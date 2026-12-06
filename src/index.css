@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #F7F7F7;
+  --bg-sidebar: #FAFAFA;
+  --bg-surface: #FFFFFF;
+  --text-primary: #1F1F1F;
+  --text-secondary: #7A7A7A;
+  --text-muted: #A3A3A3;
+  --border-line: #EFEFEF;
+  --accent-coral: #D95358;
+  --accent-soft: #EA7F81;
+  --accent-tint: #FDF1F1;
+  --semantic-success: #1E7E52;
+  --semantic-success-bg: #EEF8F3;
+  --semantic-warning: #B4690E;
+  --semantic-warning-bg: #FEF6EB;
+  --semantic-neutral: #6B7280;
+  --semantic-neutral-bg: #F3F4F6;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 乔木 UI Sheet right-drawer 缓动曲线 */
+@keyframes drawerSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes modalFadeScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.drawer-enter {
+  animation: drawerSlideIn 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.modal-enter {
+  animation: modalFadeScale 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* 乔木 UI 拖拽放置指示线（coral 2px + 圆点） */
+.drop-indicator-top {
+  position: relative;
+}
+.drop-indicator-top::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -3px;
+  height: 2px;
+  background-color: var(--accent-coral);
+  border-radius: 999px;
+  z-index: 10;
+}
+.drop-indicator-top::after {
+  content: "";
+  position: absolute;
+  left: -3px;
+  top: -6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--accent-coral);
+  z-index: 11;
+}
+
+.drop-indicator-bottom {
+  position: relative;
+}
+.drop-indicator-bottom::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 2px;
+  background-color: var(--accent-coral);
+  border-radius: 999px;
+  z-index: 10;
+}
+.drop-indicator-bottom::after {
+  content: "";
+  position: absolute;
+  left: -3px;
+  bottom: -6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--accent-coral);
+  z-index: 11;
+}
+
+/* 微交互按压手感 */
+.btn-press {
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.btn-press:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* 简洁滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #DCDCDC;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #BFBFBF;
+}

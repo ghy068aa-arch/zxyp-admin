@@ -1,0 +1,3488 @@
+{
+  "generatedAt": "2026-12-06T09:56:48.310Z",
+  "constants": {
+    "ROLE_TYPES": [
+      {
+        "key": "merchant",
+        "label": "商家",
+        "badge": "货盘入驻 · 自主发品",
+        "desc": "可自主发布展厅样品、库存尾批与新品，支持查看及管理已上架商品，同时可浏览全站货盘",
+        "subRoles": [
+          "工厂",
+          "门店样品",
+          "库存",
+          "贸易商",
+          "其它"
+        ]
+      },
+      {
+        "key": "user",
+        "label": "用户",
+        "badge": "设计师 · 工长 · 装企选货",
+        "desc": "聚焦快速选货配案、一键复制方案参数、加入选品清单、预约看样看厂及直连选品顾问",
+        "subRoles": [
+          "设计师",
+          "工长",
+          "装企",
+          "其它"
+        ]
+      }
+    ],
+    "CHANNELS": [
+      {
+        "key": "furniture",
+        "label": "家具"
+      },
+      {
+        "key": "material",
+        "label": "主材"
+      },
+      {
+        "key": "custom",
+        "label": "全屋定制"
+      },
+      {
+        "key": "factory",
+        "label": "工厂"
+      }
+    ],
+    "MATERIAL_CATEGORIES": [
+      "瓷砖",
+      "木地板",
+      "橱柜",
+      "卫浴",
+      "木门",
+      "合金门",
+      "集成吊顶",
+      "晾衣架",
+      "厨卫灯",
+      "五金配件"
+    ],
+    "CUSTOM_CATEGORIES": [
+      "整案定制",
+      "茶室空间",
+      "灯具",
+      "防盗门",
+      "窗帘",
+      "开关",
+      "地脚线",
+      "淋浴房",
+      "断桥窗"
+    ],
+    "FURN_L1_LIST": [
+      "全部",
+      "沙发",
+      "床与床垫",
+      "餐桌餐椅",
+      "茶几电视柜",
+      "柜类收纳",
+      "单椅休闲椅",
+      "书房家具",
+      "软装摆件"
+    ],
+    "FURN_TAXONOMY": {
+      "沙发": [
+        "单人沙发",
+        "双人/三人直排",
+        "转角/贵妃位",
+        "模块/异形沙发",
+        "功能沙发"
+      ],
+      "床与床垫": [
+        "实木床",
+        "软包床",
+        "悬浮床",
+        "儿童床",
+        "床垫"
+      ],
+      "餐桌餐椅": [
+        "岩板/奢石餐桌",
+        "实木餐桌",
+        "圆桌/伸缩桌",
+        "餐椅",
+        "吧椅"
+      ],
+      "茶几电视柜": [
+        "客厅茶几",
+        "边几/角几",
+        "落地电视柜",
+        "悬浮电视柜"
+      ],
+      "柜类收纳": [
+        "餐边柜",
+        "玄关柜/鞋柜",
+        "斗柜/边柜",
+        "书柜/展示柜"
+      ],
+      "单椅休闲椅": [
+        "设计师单椅",
+        "躺椅/摇椅",
+        "换鞋凳/脚踏"
+      ],
+      "书房家具": [
+        "实木书桌",
+        "老板桌/工作台",
+        "办公椅",
+        "书架"
+      ],
+      "软装摆件": [
+        "手工地毯",
+        "装饰画",
+        "落地灯/台灯",
+        "花器摆件"
+      ]
+    },
+    "FURN_HOT_L2": [
+      {
+        "l1": "沙发",
+        "l2": "单人沙发",
+        "label": "单人沙发"
+      },
+      {
+        "l1": "沙发",
+        "l2": "双人/三人直排",
+        "label": "三人直排沙发"
+      },
+      {
+        "l1": "餐桌餐椅",
+        "l2": "岩板/奢石餐桌",
+        "label": "岩板/奢石餐桌"
+      },
+      {
+        "l1": "床与床垫",
+        "l2": "悬浮床",
+        "label": "悬浮实木床"
+      },
+      {
+        "l1": "柜类收纳",
+        "l2": "餐边柜",
+        "label": "中古餐边柜"
+      }
+    ],
+    "PRODUCT_STATUS_OPTIONS": [
+      "展厅样品",
+      "库存",
+      "新货",
+      "其它"
+    ],
+    "PRICE_PROMISE_OPTIONS": [
+      "低于出厂价",
+      "出厂价",
+      "出厂价+服务费"
+    ],
+    "HANGZHOU_DISTRICTS": [
+      "上城区",
+      "拱墅区",
+      "西湖区",
+      "滨江区",
+      "萧山区",
+      "余杭区",
+      "临平区",
+      "钱塘区",
+      "富阳区",
+      "临安区",
+      "桐庐县",
+      "淳安县",
+      "建德市"
+    ],
+    "SERVICE_OPTIONS": [
+      "自提",
+      "支持配送"
+    ],
+    "FURN_STYLES": [
+      "意式极简",
+      "中古风",
+      "侘寂奶油",
+      "北欧原木",
+      "现代轻奢"
+    ],
+    "FURN_PRICE_RANGES": [
+      {
+        "key": "0-2000",
+        "label": "¥2000以下",
+        "min": 0,
+        "max": 2000
+      },
+      {
+        "key": "2000-5000",
+        "label": "¥2000-5000",
+        "min": 2000,
+        "max": 5000
+      },
+      {
+        "key": "5000-10000",
+        "label": "¥5000-10000",
+        "min": 5000,
+        "max": 10000
+      },
+      {
+        "key": "10000+",
+        "label": "¥10000以上",
+        "min": 10000,
+        "max": 9999999
+      }
+    ],
+    "FACTORY_CRAFTS": [
+      "全部",
+      "软体沙发厂",
+      "实木家具厂",
+      "全屋木作厂",
+      "岩板/奢石厂",
+      "灯饰/软装厂"
+    ],
+    "FACTORY_TAGS": [
+      "1件起订",
+      "支持来图定制",
+      "免费寄色板",
+      "支持带客看厂"
+    ],
+    "PUBLISH_DEMO_PHOTOS": [
+      "./assets/products/sofa.jpg",
+      "./assets/products/sofa_cream.jpg",
+      "./assets/products/table.jpg",
+      "./assets/products/bed.jpg",
+      "./assets/products/chair.jpg",
+      "./assets/products/sideboard.jpg",
+      "./assets/products/cabinet.jpg",
+      "./assets/products/tile.jpg"
+    ],
+    "ADVISOR_INFO": {
+      "name": "陈顾问 · 杭州选材专员",
+      "wechatId": "ZXYP_Hangzhou01",
+      "phone": "138-5710-8899",
+      "hours": "09:00 - 21:00（60秒响应 · 现场拍细节）"
+    }
+  },
+  "brands": [
+    {
+      "id": "b-eagle",
+      "name": "鹰牌陶瓷",
+      "en": "EAGLE",
+      "logo": "./assets/brands/eagle.png",
+      "tagline": "创于1974 · 中国佛山",
+      "pill": "6款特价现货",
+      "art": "tile",
+      "desc": "杭州展厅撤样与工程同批现货，佛山原厂优等品，750×1500/900×1800 大板现货直提。",
+      "tab": "materials",
+      "category": "瓷砖"
+    },
+    {
+      "id": "b-nobel",
+      "name": "诺贝尔瓷砖",
+      "en": "NABEL",
+      "logo": "./assets/brands/nobel.png",
+      "tagline": "杭州本土 · 高端岩板瓷砖",
+      "pill": "5款特价",
+      "art": "tile",
+      "desc": "杭州本土一线瓷砖大牌，主打奶油风柔光素色砖与微水泥系列，同缸号现货无色差。",
+      "tab": "materials",
+      "category": "瓷砖"
+    },
+    {
+      "id": "b-djl",
+      "name": "大角鹿超耐磨瓷砖",
+      "en": "DAJIAOLU",
+      "logo": "./assets/brands/djl.png",
+      "tagline": "超耐磨大理石瓷砖",
+      "pill": "5款现货",
+      "art": "tile",
+      "desc": "国家专利超耐磨钻石釉技术，高质感连纹大理石，适合大平层与商业工装。",
+      "tab": "materials",
+      "category": "瓷砖"
+    },
+    {
+      "id": "b-jsym",
+      "name": "金丝玉玛瓷砖",
+      "en": "KINSYOMA",
+      "logo": "./assets/brands/jsym.png",
+      "tagline": "奢石质感 · 现代轻奢",
+      "pill": "3款展厅样",
+      "art": "tile",
+      "desc": "主打K金轻奢背景墙与大规格奢石岩板，展厅拆样价格直降 65%。",
+      "tab": "materials",
+      "category": "瓷砖"
+    },
+    {
+      "id": "b-kito",
+      "name": "KITO 金意陶·瓷砖",
+      "en": "KITO",
+      "logo": "./assets/brands/kito.png",
+      "tagline": "用质感 造生活",
+      "pill": "5款特价现货",
+      "art": "tile",
+      "desc": "质感仿古砖与微水泥素色砖代表品牌，设计师全案高频选用。",
+      "tab": "materials",
+      "category": "瓷砖"
+    },
+    {
+      "id": "b-tomura",
+      "name": "TOMURA 陶木然瓷砖",
+      "en": "TOMURA",
+      "logo": "./assets/brands/tomura.png",
+      "tagline": "原木肌理 · 意式极简",
+      "pill": "4款现货",
+      "art": "tile",
+      "desc": "专注高仿真木纹砖与哑光肌理砖，全通体坯体，无缝通铺效果出众。",
+      "tab": "materials",
+      "category": "瓷砖"
+    },
+    {
+      "id": "b-dp",
+      "name": "东鹏瓷砖",
+      "en": "DONGPENG",
+      "logo": "./assets/brands/dongpeng.png",
+      "tagline": "国民建陶 · 大板工程尾批",
+      "pill": "4款尾批",
+      "art": "tile",
+      "desc": "佛山原厂工程同批余货，素色柔光与鱼肚白连纹大板杭州仓现货直发。",
+      "tab": "materials",
+      "category": "瓷砖"
+    },
+    {
+      "id": "b-sx",
+      "name": "圣象地板",
+      "en": "POWER DEKOR",
+      "logo": "./assets/brands/sx.png",
+      "tagline": "多层实木 · 地暖专供",
+      "pill": "4款特价",
+      "art": "floor",
+      "desc": "欧洲白橡三层实木与强化复合工程余货，杭州仓现货可拆单间拿货。",
+      "tab": "materials",
+      "category": "木地板"
+    },
+    {
+      "id": "b-dzr",
+      "name": "大自然地板",
+      "en": "NATURE",
+      "logo": "./assets/brands/dzr.png",
+      "tagline": "原木臻选 · ENF级环保",
+      "pill": "5款现货",
+      "art": "floor",
+      "desc": "北美黑胡桃与柚木纯实木地板，展厅撤样及尾批特价直供设计师。",
+      "tab": "materials",
+      "category": "木地板"
+    },
+    {
+      "id": "b-flge",
+      "name": "菲林格尔",
+      "en": "VOHRINGER",
+      "logo": "./assets/brands/flge.png",
+      "tagline": "始于1921 · 德系工艺",
+      "pill": "3款特价",
+      "art": "floor",
+      "desc": "德系人字拼与鱼骨拼锁扣地板，适合中古风与极简全案项目。",
+      "tab": "materials",
+      "category": "木地板"
+    },
+    {
+      "id": "b-sy",
+      "name": "世友地板",
+      "en": "SUNYARD",
+      "logo": "./assets/brands/sy.png",
+      "tagline": "钛晶面抗刮痕实木",
+      "pill": "3款现货",
+      "art": "floor",
+      "desc": "江浙沪本土大厂直供，全实木地热稳定王系列现货充足。",
+      "tab": "materials",
+      "category": "木地板"
+    },
+    {
+      "id": "b-jp",
+      "name": "金牌厨柜",
+      "en": "GOLDENHOME",
+      "logo": "./assets/brands/jp.png",
+      "tagline": "更专业的高端厨柜",
+      "pill": "3套展厅样柜",
+      "art": "cabinet",
+      "desc": "杭州闭店展厅整套样柜清样（含烤漆门板与岩板台面），可按尺寸改制安装。",
+      "tab": "materials",
+      "category": "橱柜"
+    },
+    {
+      "id": "b-zb",
+      "name": "志邦厨柜",
+      "en": "ZBOM",
+      "logo": "./assets/brands/zb.png",
+      "tagline": "专注厨房更懂生活",
+      "pill": "2套特价样柜",
+      "art": "cabinet",
+      "desc": "极简肤感PET与高光烤漆橱柜样套，含拉篮与阻尼五金，性价比极高。",
+      "tab": "materials",
+      "category": "橱柜"
+    },
+    {
+      "id": "b-olo",
+      "name": "我乐家居",
+      "en": "OLO",
+      "logo": "./assets/brands/olo.png",
+      "tagline": "设计让家更美",
+      "pill": "3套清样",
+      "art": "cabinet",
+      "desc": "主打原创设计感门型与高端岛台橱柜，展厅实物样套 3.5 折起。",
+      "tab": "materials",
+      "category": "橱柜"
+    },
+    {
+      "id": "b-arrow",
+      "name": "箭牌卫浴",
+      "en": "ARROW",
+      "logo": "./assets/brands/arrow.png",
+      "tagline": "人文卫浴 · 智能洁具",
+      "pill": "6款展厅样机",
+      "art": "sanitary",
+      "desc": "闭店展厅未通水智能马桶、实木岩板浴室柜与恒温花洒，配件齐全。",
+      "tab": "materials",
+      "category": "卫浴"
+    },
+    {
+      "id": "b-jomoo",
+      "name": "九牧厨卫",
+      "en": "JOMOO",
+      "logo": "./assets/brands/jomoo.png",
+      "tagline": "数智卫浴领导品牌",
+      "pill": "5款特价",
+      "art": "sanitary",
+      "desc": "轻智能马桶、枪灰钢琴键花洒与静音地漏工程现货，品质过硬。",
+      "tab": "materials",
+      "category": "卫浴"
+    },
+    {
+      "id": "b-hegii",
+      "name": "恒洁卫浴",
+      "en": "HEGII",
+      "logo": "./assets/brands/hegii.png",
+      "tagline": "质美中国 · 全卫空间",
+      "pill": "4款现货",
+      "art": "sanitary",
+      "desc": "Q9系列智能一体机与极简壁挂马桶展厅撤样，现场通电验机。",
+      "tab": "materials",
+      "category": "卫浴"
+    },
+    {
+      "id": "b-kohler",
+      "name": "科勒",
+      "en": "KOHLER",
+      "logo": "./assets/brands/kohler.png",
+      "tagline": "始于1873 · 优雅生活",
+      "pill": "3款孤品特价",
+      "art": "sanitary",
+      "desc": "一线奢华卫浴展厅撤样孤品，铸铁浴缸、龙头与台下盆 3.2 折起。",
+      "tab": "materials",
+      "category": "卫浴"
+    },
+    {
+      "id": "b-tata",
+      "name": "TATA木门",
+      "en": "TATA",
+      "logo": "./assets/brands/tata.png",
+      "tagline": "45°斜口软磁吸静音门",
+      "pill": "5款特价",
+      "art": "door",
+      "desc": "极简通顶隐形门与肤感烤漆静音门，支持现货洞口直配或工厂定制。",
+      "tab": "materials",
+      "category": "木门"
+    },
+    {
+      "id": "b-mt",
+      "name": "梦天木作",
+      "en": "MENGTIAN",
+      "logo": "./assets/brands/mt.png",
+      "tagline": "高定木门 · 门墙柜一体",
+      "pill": "3款展厅样",
+      "art": "door",
+      "desc": "水漆高端实木复合门与护墙格栅同色体系，设计师大宅首选。",
+      "tab": "materials",
+      "category": "木门"
+    },
+    {
+      "id": "b-spbs",
+      "name": "尚品本色",
+      "en": "SUPERUS",
+      "logo": "./assets/brands/spbs.png",
+      "tagline": "意式极简建筑木门",
+      "pill": "4款现货",
+      "art": "door",
+      "desc": "超薄极窄边框与一门到顶系列，展厅样门及工厂直供特价。",
+      "tab": "materials",
+      "category": "木门"
+    },
+    {
+      "id": "b-py",
+      "name": "派雅门窗",
+      "en": "PAIYA",
+      "logo": "./assets/brands/py.png",
+      "tagline": "深舒适系统门窗",
+      "pill": "3款特价",
+      "art": "window",
+      "desc": "厨卫极窄 16mm 钛镁合金推拉门与平开门，超白长虹玻璃现货。",
+      "tab": "materials",
+      "category": "合金门"
+    },
+    {
+      "id": "b-hp1",
+      "name": "皇派系统门窗",
+      "en": "PHONPA",
+      "logo": "./assets/brands/hp.png",
+      "tagline": "高端隔音系统门窗",
+      "pill": "4款现货",
+      "art": "window",
+      "desc": "阳台重型极窄三联动推拉门，进口五金执手，隔音密封出众。",
+      "tab": "materials",
+      "category": "合金门"
+    },
+    {
+      "id": "b-yh",
+      "name": "亿合门窗",
+      "en": "EEHE",
+      "logo": "./assets/brands/yh.png",
+      "tagline": "全防护隔音合金门",
+      "pill": "3款现货",
+      "art": "window",
+      "desc": "极简油砂玻璃卫生间单包套合金门，杭州本地测量与快速交付。",
+      "tab": "materials",
+      "category": "合金门"
+    },
+    {
+      "id": "b-yb",
+      "name": "友邦吊顶",
+      "en": "YOUPON",
+      "logo": "./assets/brands/yb.png",
+      "tagline": "集成吊顶缔造者",
+      "pill": "4款特价",
+      "art": "light",
+      "desc": "蜂窝大板无框吊顶与线性隐藏风口浴霸，告别传统小铝扣板。",
+      "tab": "materials",
+      "category": "集成吊顶"
+    },
+    {
+      "id": "b-aupu",
+      "name": "奥普",
+      "en": "AUPU",
+      "logo": "./assets/brands/aupu.png",
+      "tagline": "为爱设计 · 暖风浴霸",
+      "pill": "5款现货",
+      "art": "light",
+      "desc": "杭州本土品牌，极简线型大板浴霸与凉霸全新工程余货，适配现代极简卫浴。",
+      "tab": "materials",
+      "category": "集成吊顶"
+    },
+    {
+      "id": "b-fsl",
+      "name": "法狮龙",
+      "en": "FSILON",
+      "logo": "./assets/brands/fsl.png",
+      "tagline": "客厅顶墙蜂窝大板",
+      "pill": "3款现货",
+      "art": "light",
+      "desc": "大尺寸抗油污厨卫蜂窝板，极简隐缝安装，支持同城直配。",
+      "tab": "materials",
+      "category": "集成吊顶"
+    },
+    {
+      "id": "b-htt",
+      "name": "好太太",
+      "en": "HOTATA",
+      "logo": "./assets/brands/htt.png",
+      "tagline": "隐形嵌入式智能晾衣机",
+      "pill": "4款现货",
+      "art": "hardware",
+      "desc": "超薄 6cm 隐藏式内嵌晾衣机，收起与吊顶齐平，阳台颜值利器。",
+      "tab": "materials",
+      "category": "晾衣架"
+    },
+    {
+      "id": "b-mrbond",
+      "name": "邦先生",
+      "en": "MR.BOND",
+      "logo": "./assets/brands/mrbond.png",
+      "tagline": "德系精工隐形晾晒",
+      "pill": "3款特价",
+      "art": "hardware",
+      "desc": "全机身哑光极简隐形机，带全景广角柔光照明，全新原盒现货。",
+      "tab": "materials",
+      "category": "晾衣架"
+    },
+    {
+      "id": "b-opple1",
+      "name": "欧普照明",
+      "en": "OPPLE",
+      "logo": "./assets/brands/opple.png",
+      "tagline": "高显指防雾防眩厨卫灯",
+      "pill": "6款特价",
+      "art": "light",
+      "desc": "Ra97高显指蜂窝大板平板灯与防雾筒射灯，色温精准无频闪。",
+      "tab": "materials",
+      "category": "厨卫灯"
+    },
+    {
+      "id": "b-nvc1",
+      "name": "雷士照明",
+      "en": "NVC",
+      "logo": "./assets/brands/nvc.png",
+      "tagline": "商业级深防眩筒射灯",
+      "pill": "5款现货",
+      "art": "light",
+      "desc": "厨房防油烟线型灯与卫生间镜前防雾射灯，工程批发现货直发。",
+      "tab": "materials",
+      "category": "厨卫灯"
+    },
+    {
+      "id": "b-kl",
+      "name": "坚朗五金",
+      "en": "KINLONG",
+      "logo": "./assets/brands/kl.png",
+      "tagline": "建筑门窗与卫浴五金",
+      "pill": "6款现货",
+      "art": "hardware",
+      "desc": "静音磁吸门锁、隐藏式三维合页与卫浴挂件，工程余货超低价。",
+      "tab": "materials",
+      "category": "五金配件"
+    },
+    {
+      "id": "b-blum",
+      "name": "百隆",
+      "en": "BLUM",
+      "logo": "./assets/brands/blum.png",
+      "tagline": "奥地利原装柜体五金",
+      "pill": "5款特价",
+      "art": "hardware",
+      "desc": "原装阻尼铰链、隐藏托底轨与上翻支撑件，全屋定制高配首选。",
+      "tab": "materials",
+      "category": "五金配件"
+    },
+    {
+      "id": "b-hettich",
+      "name": "海蒂诗",
+      "en": "HETTICH",
+      "logo": "./assets/brands/hettich.png",
+      "tagline": "德国百年家具五金",
+      "pill": "4款现货",
+      "art": "hardware",
+      "desc": "德系极简抽屉滑轨与衣柜缓冲铰链，杭州仓正品现货直供。",
+      "tab": "materials",
+      "category": "五金配件"
+    },
+    {
+      "id": "c-oppolia",
+      "name": "欧铂丽",
+      "en": "OPPOLIA",
+      "logo": "./assets/brands/oppolia.png",
+      "tagline": "欧派集团 · 轻奢整案",
+      "pill": "4套特价样柜",
+      "art": "cabinet",
+      "desc": "欧派集团旗下年轻轻奢整案定制，涵盖衣柜、餐边柜、护墙与隐形门一体化。",
+      "tab": "custom",
+      "category": "整案定制"
+    },
+    {
+      "id": "c-schmidt",
+      "name": "司米",
+      "en": "SCHMIDT",
+      "logo": "./assets/brands/schmidt.png",
+      "tagline": "高端整案定制",
+      "pill": "3套高定清样",
+      "art": "cabinet",
+      "desc": "法式轻奢与意式高定整家定制，爱格板/进口烤漆工艺，杭州展厅直连。",
+      "tab": "custom",
+      "category": "整案定制"
+    },
+    {
+      "id": "c-oppein",
+      "name": "欧派整家定制",
+      "en": "OPPEIN",
+      "logo": "./assets/brands/oppein.png",
+      "tagline": "有家有爱 · 整家全案",
+      "pill": "5款直供方案",
+      "art": "cabinet",
+      "desc": "一线全屋定制龙头渠道直供，涵盖衣帽间、餐边柜与高定厨柜样套清仓。",
+      "tab": "custom",
+      "category": "整案定制"
+    },
+    {
+      "id": "c-sogal",
+      "name": "索菲亚定制家居",
+      "en": "SOGAL",
+      "logo": "./assets/brands/sogal.png",
+      "tagline": "整家定制 · 康纯板",
+      "pill": "3套展厅特价",
+      "art": "cabinet",
+      "desc": "康纯零醛板材衣柜与玄关系统，展厅样柜清仓与全案渠道价同步开放。",
+      "tab": "custom",
+      "category": "整案定制"
+    },
+    {
+      "id": "c-tubao-tea",
+      "name": "兔宝宝整木茶空间",
+      "en": "TUBAO",
+      "logo": "./assets/brands/tubao.png",
+      "tagline": "德清源头 · 原木博古架",
+      "pill": "3套整装方案",
+      "art": "teahouse",
+      "desc": "浙北德清本土环保整木品牌，宋氏禅意原木博古架与茶室护墙整案定制。",
+      "tab": "custom",
+      "category": "茶室空间"
+    },
+    {
+      "id": "c-mgs",
+      "name": "莫干山整木茶空间",
+      "en": "MOGANSHAN",
+      "logo": "./assets/brands/mgs.png",
+      "tagline": "本土原木 · 茶室整木定制",
+      "pill": "4款现货茶柜",
+      "art": "teahouse",
+      "desc": "德清源头大厂直供，黑胡桃与白蜡木茶空间系统，杭州周边极速上门复尺。",
+      "tab": "custom",
+      "category": "茶室空间"
+    },
+    {
+      "id": "c-qnz",
+      "name": "千年舟原木定制",
+      "en": "TREEZO",
+      "logo": "./assets/brands/qnz.png",
+      "tagline": "宋韵原木 · 东方雅居",
+      "pill": "3款特价",
+      "art": "teahouse",
+      "desc": "杭州本土龙头板材品牌整木线，主打自然肌理木饰面与茶室收纳柜。",
+      "tab": "custom",
+      "category": "茶室空间"
+    },
+    {
+      "id": "c-nvc",
+      "name": "雷士照明",
+      "en": "NVC",
+      "logo": "./assets/brands/nvc.png",
+      "tagline": "全屋无主灯智能方案",
+      "pill": "6款特价现货",
+      "art": "light",
+      "desc": "磁吸轨道灯、极窄深防眩射灯与智能调光驱动，展厅样灯与现货齐发。",
+      "tab": "custom",
+      "category": "灯具"
+    },
+    {
+      "id": "c-opple",
+      "name": "欧普照明",
+      "en": "OPPLE",
+      "logo": "./assets/brands/opple.png",
+      "tagline": "全屋智能光环境设计",
+      "pill": "5款现货",
+      "art": "light",
+      "desc": "极简客厅主灯、餐吊灯与全光谱护眼吸顶灯，设计师配灯一站搞定。",
+      "tab": "custom",
+      "category": "灯具"
+    },
+    {
+      "id": "c-cdn",
+      "name": "西顿照明",
+      "en": "CDN",
+      "logo": "./assets/brands/cdn.png",
+      "tagline": "星级酒店级建筑照明",
+      "pill": "4款展厅样",
+      "art": "light",
+      "desc": "专业级洗墙灯与高显指博物馆射灯，高端住宅全案常用照明品牌。",
+      "tab": "custom",
+      "category": "灯具"
+    },
+    {
+      "id": "c-wl",
+      "name": "王力安防",
+      "en": "WONLY",
+      "logo": "./assets/brands/wl.png",
+      "tagline": "智能铸铝装甲入户门",
+      "pill": "3樘特价样门",
+      "art": "door",
+      "desc": "极简平板装甲门与自动反锁安全门，适配高端精装房入户换门需求。",
+      "tab": "custom",
+      "category": "防盗门"
+    },
+    {
+      "id": "c-by",
+      "name": "步阳安全门",
+      "en": "BUYANG",
+      "logo": "./assets/brands/by.png",
+      "tagline": "国民精工防盗安全门",
+      "pill": "4樘现货",
+      "art": "door",
+      "desc": "浙江永康直供，哑光灰/黑胡桃木纹极简款，隔音加厚门扇。",
+      "tab": "custom",
+      "category": "防盗门"
+    },
+    {
+      "id": "c-pp",
+      "name": "盼盼安全门",
+      "en": "PANPAN",
+      "logo": "./assets/brands/pp.png",
+      "tagline": "经典安全 · 静音入户",
+      "pill": "3樘现货",
+      "art": "door",
+      "desc": "防撬钢质与实木复合入户门，杭州本地包拆旧安装。",
+      "tab": "custom",
+      "category": "防盗门"
+    },
+    {
+      "id": "c-ryds",
+      "name": "如鱼得水窗帘",
+      "en": "RUYIDESHUI",
+      "logo": "./assets/brands/ryds.png",
+      "tagline": "西装工艺 · 高定成品帘",
+      "pill": "5款展厅样布",
+      "art": "curtain",
+      "desc": "高端雪尼尔与进口亚麻遮光帘，高温记忆定型，自带垂直雕塑垂感。",
+      "tab": "custom",
+      "category": "窗帘"
+    },
+    {
+      "id": "c-mlk",
+      "name": "摩力克布艺",
+      "en": "MOLIK",
+      "logo": "./assets/brands/mlk.png",
+      "tagline": "始于1982 · 整体软装布艺",
+      "pill": "4款特价",
+      "art": "curtain",
+      "desc": "主打意式素色羊绒感面料与梦幻帘，支持杭州全城上门测量安装。",
+      "tab": "custom",
+      "category": "窗帘"
+    },
+    {
+      "id": "c-milan",
+      "name": "米兰软装",
+      "en": "MILAN",
+      "logo": "./assets/brands/milan.png",
+      "tagline": "墙布窗帘一体化配案",
+      "pill": "4款现货",
+      "art": "curtain",
+      "desc": "无缝提花墙布与同色系窗帘组合，快速统一客餐厅软装基调。",
+      "tab": "custom",
+      "category": "窗帘"
+    },
+    {
+      "id": "c-bull",
+      "name": "公牛",
+      "en": "BULL",
+      "logo": "./assets/brands/bull.png",
+      "tagline": "蝶翼超薄纯平大板开关",
+      "pill": "6款特价现货",
+      "art": "hardware",
+      "desc": "超薄无框磨砂灰/奶油白联体开关与轨道插座，全新工程批发现货。",
+      "tab": "custom",
+      "category": "开关"
+    },
+    {
+      "id": "c-schneider",
+      "name": "施耐德电气",
+      "en": "Schneider",
+      "logo": "./assets/brands/schneider.png",
+      "tagline": "法式极简皓呈/珍铂系列",
+      "pill": "5款现货",
+      "art": "hardware",
+      "desc": "设计师最爱的无边框纯平大面板，肤感哑光不留指纹，支持零火智能。",
+      "tab": "custom",
+      "category": "开关"
+    },
+    {
+      "id": "c-siemens",
+      "name": "西门子家居电气",
+      "en": "SIEMENS",
+      "logo": "./assets/brands/siemens.png",
+      "tagline": "德系极简睿致纯平开关",
+      "pill": "4款特价",
+      "art": "hardware",
+      "desc": "经典德系工业极简线条，阻燃PC材质，多联框无缝拼接。",
+      "tab": "custom",
+      "category": "开关"
+    },
+    {
+      "id": "c-der",
+      "name": "德尔地材与踢脚线",
+      "en": "DER",
+      "logo": "./assets/brands/der.png",
+      "tagline": "极窄铝合金 & 实木配套线",
+      "pill": "5款现货直发",
+      "art": "floor",
+      "desc": "上市公司德尔原厂配套踢脚线系统，涵盖 3cm 极窄拉丝黑金属线与隐藏发光灯槽线。",
+      "tab": "custom",
+      "category": "地脚线"
+    },
+    {
+      "id": "c-tubao",
+      "name": "兔宝宝实木踢脚线",
+      "en": "TUBAO",
+      "logo": "./assets/brands/tubao.png",
+      "tagline": "黑胡桃 / 白橡实木收口线",
+      "pill": "4款现货",
+      "art": "floor",
+      "desc": "与木门及地板精准对色，ENF 级纯实木烘干不变形，支持杭州同城快发与定制收口。",
+      "tab": "custom",
+      "category": "地脚线"
+    },
+    {
+      "id": "c-deli",
+      "name": "德立淋浴房",
+      "en": "DELICACY",
+      "logo": "./assets/brands/deli.png",
+      "tagline": "极窄全景无框钢化淋浴房",
+      "pill": "3套展厅样",
+      "art": "sanitary",
+      "desc": "汽车级3C认证超白防爆玻璃，哑黑/枪灰极窄型材，闭店样套大幅让利。",
+      "tab": "custom",
+      "category": "淋浴房"
+    },
+    {
+      "id": "c-lens",
+      "name": "朗斯家居",
+      "en": "LENS",
+      "logo": "./assets/brands/lens.png",
+      "tagline": "高端定制极简隔断",
+      "pill": "3套特价",
+      "art": "sanitary",
+      "desc": "一字型与钻石型全景门，静音不锈钢滑轮，支持杭州非标定制复尺。",
+      "tab": "custom",
+      "category": "淋浴房"
+    },
+    {
+      "id": "c-hp2",
+      "name": "皇派门窗",
+      "en": "PHONPA",
+      "logo": "./assets/brands/hp.png",
+      "tagline": "高端隔音断桥铝系统窗",
+      "pill": "4款特价样窗",
+      "art": "window",
+      "desc": "115断桥多腔体隔热型材，三玻两腔中空充氩气，临街降噪 42dB。",
+      "tab": "custom",
+      "category": "断桥窗"
+    },
+    {
+      "id": "c-xhx",
+      "name": "新豪轩门窗",
+      "en": "XINHAOXUAN",
+      "logo": "./assets/brands/xhx.png",
+      "tagline": "极窄全景落地封窗系统",
+      "pill": "3款直供",
+      "art": "window",
+      "desc": "高颜值隐藏排水系统窗与内开内倒窗，江景大平层落地封窗利器。",
+      "tab": "custom",
+      "category": "断桥窗"
+    }
+  ],
+  "materialBrandsByCategory": {
+    "瓷砖": [
+      {
+        "id": "b-eagle",
+        "name": "鹰牌陶瓷",
+        "en": "EAGLE",
+        "logo": "./assets/brands/eagle.png",
+        "tagline": "创于1974 · 中国佛山",
+        "pill": "6款特价现货",
+        "art": "tile",
+        "desc": "杭州展厅撤样与工程同批现货，佛山原厂优等品，750×1500/900×1800 大板现货直提。"
+      },
+      {
+        "id": "b-nobel",
+        "name": "诺贝尔瓷砖",
+        "en": "NABEL",
+        "logo": "./assets/brands/nobel.png",
+        "tagline": "杭州本土 · 高端岩板瓷砖",
+        "pill": "5款特价",
+        "art": "tile",
+        "desc": "杭州本土一线瓷砖大牌，主打奶油风柔光素色砖与微水泥系列，同缸号现货无色差。"
+      },
+      {
+        "id": "b-djl",
+        "name": "大角鹿超耐磨瓷砖",
+        "en": "DAJIAOLU",
+        "logo": "./assets/brands/djl.png",
+        "tagline": "超耐磨大理石瓷砖",
+        "pill": "5款现货",
+        "art": "tile",
+        "desc": "国家专利超耐磨钻石釉技术，高质感连纹大理石，适合大平层与商业工装。"
+      },
+      {
+        "id": "b-jsym",
+        "name": "金丝玉玛瓷砖",
+        "en": "KINSYOMA",
+        "logo": "./assets/brands/jsym.png",
+        "tagline": "奢石质感 · 现代轻奢",
+        "pill": "3款展厅样",
+        "art": "tile",
+        "desc": "主打K金轻奢背景墙与大规格奢石岩板，展厅拆样价格直降 65%。"
+      },
+      {
+        "id": "b-kito",
+        "name": "KITO 金意陶·瓷砖",
+        "en": "KITO",
+        "logo": "./assets/brands/kito.png",
+        "tagline": "用质感 造生活",
+        "pill": "5款特价现货",
+        "art": "tile",
+        "desc": "质感仿古砖与微水泥素色砖代表品牌，设计师全案高频选用。"
+      },
+      {
+        "id": "b-tomura",
+        "name": "TOMURA 陶木然瓷砖",
+        "en": "TOMURA",
+        "logo": "./assets/brands/tomura.png",
+        "tagline": "原木肌理 · 意式极简",
+        "pill": "4款现货",
+        "art": "tile",
+        "desc": "专注高仿真木纹砖与哑光肌理砖，全通体坯体，无缝通铺效果出众。"
+      },
+      {
+        "id": "b-dp",
+        "name": "东鹏瓷砖",
+        "en": "DONGPENG",
+        "logo": "./assets/brands/dongpeng.png",
+        "tagline": "国民建陶 · 大板工程尾批",
+        "pill": "4款尾批",
+        "art": "tile",
+        "desc": "佛山原厂工程同批余货，素色柔光与鱼肚白连纹大板杭州仓现货直发。"
+      }
+    ],
+    "木地板": [
+      {
+        "id": "b-sx",
+        "name": "圣象地板",
+        "en": "POWER DEKOR",
+        "logo": "./assets/brands/sx.png",
+        "tagline": "多层实木 · 地暖专供",
+        "pill": "4款特价",
+        "art": "floor",
+        "desc": "欧洲白橡三层实木与强化复合工程余货，杭州仓现货可拆单间拿货。"
+      },
+      {
+        "id": "b-dzr",
+        "name": "大自然地板",
+        "en": "NATURE",
+        "logo": "./assets/brands/dzr.png",
+        "tagline": "原木臻选 · ENF级环保",
+        "pill": "5款现货",
+        "art": "floor",
+        "desc": "北美黑胡桃与柚木纯实木地板，展厅撤样及尾批特价直供设计师。"
+      },
+      {
+        "id": "b-flge",
+        "name": "菲林格尔",
+        "en": "VOHRINGER",
+        "logo": "./assets/brands/flge.png",
+        "tagline": "始于1921 · 德系工艺",
+        "pill": "3款特价",
+        "art": "floor",
+        "desc": "德系人字拼与鱼骨拼锁扣地板，适合中古风与极简全案项目。"
+      },
+      {
+        "id": "b-sy",
+        "name": "世友地板",
+        "en": "SUNYARD",
+        "logo": "./assets/brands/sy.png",
+        "tagline": "钛晶面抗刮痕实木",
+        "pill": "3款现货",
+        "art": "floor",
+        "desc": "江浙沪本土大厂直供，全实木地热稳定王系列现货充足。"
+      }
+    ],
+    "橱柜": [
+      {
+        "id": "b-jp",
+        "name": "金牌厨柜",
+        "en": "GOLDENHOME",
+        "logo": "./assets/brands/jp.png",
+        "tagline": "更专业的高端厨柜",
+        "pill": "3套展厅样柜",
+        "art": "cabinet",
+        "desc": "杭州闭店展厅整套样柜清样（含烤漆门板与岩板台面），可按尺寸改制安装。"
+      },
+      {
+        "id": "b-zb",
+        "name": "志邦厨柜",
+        "en": "ZBOM",
+        "logo": "./assets/brands/zb.png",
+        "tagline": "专注厨房更懂生活",
+        "pill": "2套特价样柜",
+        "art": "cabinet",
+        "desc": "极简肤感PET与高光烤漆橱柜样套，含拉篮与阻尼五金，性价比极高。"
+      },
+      {
+        "id": "b-olo",
+        "name": "我乐家居",
+        "en": "OLO",
+        "logo": "./assets/brands/olo.png",
+        "tagline": "设计让家更美",
+        "pill": "3套清样",
+        "art": "cabinet",
+        "desc": "主打原创设计感门型与高端岛台橱柜，展厅实物样套 3.5 折起。"
+      }
+    ],
+    "卫浴": [
+      {
+        "id": "b-arrow",
+        "name": "箭牌卫浴",
+        "en": "ARROW",
+        "logo": "./assets/brands/arrow.png",
+        "tagline": "人文卫浴 · 智能洁具",
+        "pill": "6款展厅样机",
+        "art": "sanitary",
+        "desc": "闭店展厅未通水智能马桶、实木岩板浴室柜与恒温花洒，配件齐全。"
+      },
+      {
+        "id": "b-jomoo",
+        "name": "九牧厨卫",
+        "en": "JOMOO",
+        "logo": "./assets/brands/jomoo.png",
+        "tagline": "数智卫浴领导品牌",
+        "pill": "5款特价",
+        "art": "sanitary",
+        "desc": "轻智能马桶、枪灰钢琴键花洒与静音地漏工程现货，品质过硬。"
+      },
+      {
+        "id": "b-hegii",
+        "name": "恒洁卫浴",
+        "en": "HEGII",
+        "logo": "./assets/brands/hegii.png",
+        "tagline": "质美中国 · 全卫空间",
+        "pill": "4款现货",
+        "art": "sanitary",
+        "desc": "Q9系列智能一体机与极简壁挂马桶展厅撤样，现场通电验机。"
+      },
+      {
+        "id": "b-kohler",
+        "name": "科勒",
+        "en": "KOHLER",
+        "logo": "./assets/brands/kohler.png",
+        "tagline": "始于1873 · 优雅生活",
+        "pill": "3款孤品特价",
+        "art": "sanitary",
+        "desc": "一线奢华卫浴展厅撤样孤品，铸铁浴缸、龙头与台下盆 3.2 折起。"
+      }
+    ],
+    "木门": [
+      {
+        "id": "b-tata",
+        "name": "TATA木门",
+        "en": "TATA",
+        "logo": "./assets/brands/tata.png",
+        "tagline": "45°斜口软磁吸静音门",
+        "pill": "5款特价",
+        "art": "door",
+        "desc": "极简通顶隐形门与肤感烤漆静音门，支持现货洞口直配或工厂定制。"
+      },
+      {
+        "id": "b-mt",
+        "name": "梦天木作",
+        "en": "MENGTIAN",
+        "logo": "./assets/brands/mt.png",
+        "tagline": "高定木门 · 门墙柜一体",
+        "pill": "3款展厅样",
+        "art": "door",
+        "desc": "水漆高端实木复合门与护墙格栅同色体系，设计师大宅首选。"
+      },
+      {
+        "id": "b-spbs",
+        "name": "尚品本色",
+        "en": "SUPERUS",
+        "logo": "./assets/brands/spbs.png",
+        "tagline": "意式极简建筑木门",
+        "pill": "4款现货",
+        "art": "door",
+        "desc": "超薄极窄边框与一门到顶系列，展厅样门及工厂直供特价。"
+      }
+    ],
+    "合金门": [
+      {
+        "id": "b-py",
+        "name": "派雅门窗",
+        "en": "PAIYA",
+        "logo": "./assets/brands/py.png",
+        "tagline": "深舒适系统门窗",
+        "pill": "3款特价",
+        "art": "window",
+        "desc": "厨卫极窄 16mm 钛镁合金推拉门与平开门，超白长虹玻璃现货。"
+      },
+      {
+        "id": "b-hp1",
+        "name": "皇派系统门窗",
+        "en": "PHONPA",
+        "logo": "./assets/brands/hp.png",
+        "tagline": "高端隔音系统门窗",
+        "pill": "4款现货",
+        "art": "window",
+        "desc": "阳台重型极窄三联动推拉门，进口五金执手，隔音密封出众。"
+      },
+      {
+        "id": "b-yh",
+        "name": "亿合门窗",
+        "en": "EEHE",
+        "logo": "./assets/brands/yh.png",
+        "tagline": "全防护隔音合金门",
+        "pill": "3款现货",
+        "art": "window",
+        "desc": "极简油砂玻璃卫生间单包套合金门，杭州本地测量与快速交付。"
+      }
+    ],
+    "集成吊顶": [
+      {
+        "id": "b-yb",
+        "name": "友邦吊顶",
+        "en": "YOUPON",
+        "logo": "./assets/brands/yb.png",
+        "tagline": "集成吊顶缔造者",
+        "pill": "4款特价",
+        "art": "light",
+        "desc": "蜂窝大板无框吊顶与线性隐藏风口浴霸，告别传统小铝扣板。"
+      },
+      {
+        "id": "b-aupu",
+        "name": "奥普",
+        "en": "AUPU",
+        "logo": "./assets/brands/aupu.png",
+        "tagline": "为爱设计 · 暖风浴霸",
+        "pill": "5款现货",
+        "art": "light",
+        "desc": "杭州本土品牌，极简线型大板浴霸与凉霸全新工程余货，适配现代极简卫浴。"
+      },
+      {
+        "id": "b-fsl",
+        "name": "法狮龙",
+        "en": "FSILON",
+        "logo": "./assets/brands/fsl.png",
+        "tagline": "客厅顶墙蜂窝大板",
+        "pill": "3款现货",
+        "art": "light",
+        "desc": "大尺寸抗油污厨卫蜂窝板，极简隐缝安装，支持同城直配。"
+      }
+    ],
+    "晾衣架": [
+      {
+        "id": "b-htt",
+        "name": "好太太",
+        "en": "HOTATA",
+        "logo": "./assets/brands/htt.png",
+        "tagline": "隐形嵌入式智能晾衣机",
+        "pill": "4款现货",
+        "art": "hardware",
+        "desc": "超薄 6cm 隐藏式内嵌晾衣机，收起与吊顶齐平，阳台颜值利器。"
+      },
+      {
+        "id": "b-mrbond",
+        "name": "邦先生",
+        "en": "MR.BOND",
+        "logo": "./assets/brands/mrbond.png",
+        "tagline": "德系精工隐形晾晒",
+        "pill": "3款特价",
+        "art": "hardware",
+        "desc": "全机身哑光极简隐形机，带全景广角柔光照明，全新原盒现货。"
+      }
+    ],
+    "厨卫灯": [
+      {
+        "id": "b-opple1",
+        "name": "欧普照明",
+        "en": "OPPLE",
+        "logo": "./assets/brands/opple.png",
+        "tagline": "高显指防雾防眩厨卫灯",
+        "pill": "6款特价",
+        "art": "light",
+        "desc": "Ra97高显指蜂窝大板平板灯与防雾筒射灯，色温精准无频闪。"
+      },
+      {
+        "id": "b-nvc1",
+        "name": "雷士照明",
+        "en": "NVC",
+        "logo": "./assets/brands/nvc.png",
+        "tagline": "商业级深防眩筒射灯",
+        "pill": "5款现货",
+        "art": "light",
+        "desc": "厨房防油烟线型灯与卫生间镜前防雾射灯，工程批发现货直发。"
+      }
+    ],
+    "五金配件": [
+      {
+        "id": "b-kl",
+        "name": "坚朗五金",
+        "en": "KINLONG",
+        "logo": "./assets/brands/kl.png",
+        "tagline": "建筑门窗与卫浴五金",
+        "pill": "6款现货",
+        "art": "hardware",
+        "desc": "静音磁吸门锁、隐藏式三维合页与卫浴挂件，工程余货超低价。"
+      },
+      {
+        "id": "b-blum",
+        "name": "百隆",
+        "en": "BLUM",
+        "logo": "./assets/brands/blum.png",
+        "tagline": "奥地利原装柜体五金",
+        "pill": "5款特价",
+        "art": "hardware",
+        "desc": "原装阻尼铰链、隐藏托底轨与上翻支撑件，全屋定制高配首选。"
+      },
+      {
+        "id": "b-hettich",
+        "name": "海蒂诗",
+        "en": "HETTICH",
+        "logo": "./assets/brands/hettich.png",
+        "tagline": "德国百年家具五金",
+        "pill": "4款现货",
+        "art": "hardware",
+        "desc": "德系极简抽屉滑轨与衣柜缓冲铰链，杭州仓正品现货直供。"
+      }
+    ]
+  },
+  "customBrandsByCategory": {
+    "整案定制": [
+      {
+        "id": "c-oppolia",
+        "name": "欧铂丽",
+        "en": "OPPOLIA",
+        "logo": "./assets/brands/oppolia.png",
+        "tagline": "欧派集团 · 轻奢整案",
+        "pill": "4套特价样柜",
+        "art": "cabinet",
+        "desc": "欧派集团旗下年轻轻奢整案定制，涵盖衣柜、餐边柜、护墙与隐形门一体化。"
+      },
+      {
+        "id": "c-schmidt",
+        "name": "司米",
+        "en": "SCHMIDT",
+        "logo": "./assets/brands/schmidt.png",
+        "tagline": "高端整案定制",
+        "pill": "3套高定清样",
+        "art": "cabinet",
+        "desc": "法式轻奢与意式高定整家定制，爱格板/进口烤漆工艺，杭州展厅直连。"
+      },
+      {
+        "id": "c-oppein",
+        "name": "欧派整家定制",
+        "en": "OPPEIN",
+        "logo": "./assets/brands/oppein.png",
+        "tagline": "有家有爱 · 整家全案",
+        "pill": "5款直供方案",
+        "art": "cabinet",
+        "desc": "一线全屋定制龙头渠道直供，涵盖衣帽间、餐边柜与高定厨柜样套清仓。"
+      },
+      {
+        "id": "c-sogal",
+        "name": "索菲亚定制家居",
+        "en": "SOGAL",
+        "logo": "./assets/brands/sogal.png",
+        "tagline": "整家定制 · 康纯板",
+        "pill": "3套展厅特价",
+        "art": "cabinet",
+        "desc": "康纯零醛板材衣柜与玄关系统，展厅样柜清仓与全案渠道价同步开放。"
+      }
+    ],
+    "茶室空间": [
+      {
+        "id": "c-tubao-tea",
+        "name": "兔宝宝整木茶空间",
+        "en": "TUBAO",
+        "logo": "./assets/brands/tubao.png",
+        "tagline": "德清源头 · 原木博古架",
+        "pill": "3套整装方案",
+        "art": "teahouse",
+        "desc": "浙北德清本土环保整木品牌，宋氏禅意原木博古架与茶室护墙整案定制。"
+      },
+      {
+        "id": "c-mgs",
+        "name": "莫干山整木茶空间",
+        "en": "MOGANSHAN",
+        "logo": "./assets/brands/mgs.png",
+        "tagline": "本土原木 · 茶室整木定制",
+        "pill": "4款现货茶柜",
+        "art": "teahouse",
+        "desc": "德清源头大厂直供，黑胡桃与白蜡木茶空间系统，杭州周边极速上门复尺。"
+      },
+      {
+        "id": "c-qnz",
+        "name": "千年舟原木定制",
+        "en": "TREEZO",
+        "logo": "./assets/brands/qnz.png",
+        "tagline": "宋韵原木 · 东方雅居",
+        "pill": "3款特价",
+        "art": "teahouse",
+        "desc": "杭州本土龙头板材品牌整木线，主打自然肌理木饰面与茶室收纳柜。"
+      }
+    ],
+    "灯具": [
+      {
+        "id": "c-nvc",
+        "name": "雷士照明",
+        "en": "NVC",
+        "logo": "./assets/brands/nvc.png",
+        "tagline": "全屋无主灯智能方案",
+        "pill": "6款特价现货",
+        "art": "light",
+        "desc": "磁吸轨道灯、极窄深防眩射灯与智能调光驱动，展厅样灯与现货齐发。"
+      },
+      {
+        "id": "c-opple",
+        "name": "欧普照明",
+        "en": "OPPLE",
+        "logo": "./assets/brands/opple.png",
+        "tagline": "全屋智能光环境设计",
+        "pill": "5款现货",
+        "art": "light",
+        "desc": "极简客厅主灯、餐吊灯与全光谱护眼吸顶灯，设计师配灯一站搞定。"
+      },
+      {
+        "id": "c-cdn",
+        "name": "西顿照明",
+        "en": "CDN",
+        "logo": "./assets/brands/cdn.png",
+        "tagline": "星级酒店级建筑照明",
+        "pill": "4款展厅样",
+        "art": "light",
+        "desc": "专业级洗墙灯与高显指博物馆射灯，高端住宅全案常用照明品牌。"
+      }
+    ],
+    "防盗门": [
+      {
+        "id": "c-wl",
+        "name": "王力安防",
+        "en": "WONLY",
+        "logo": "./assets/brands/wl.png",
+        "tagline": "智能铸铝装甲入户门",
+        "pill": "3樘特价样门",
+        "art": "door",
+        "desc": "极简平板装甲门与自动反锁安全门，适配高端精装房入户换门需求。"
+      },
+      {
+        "id": "c-by",
+        "name": "步阳安全门",
+        "en": "BUYANG",
+        "logo": "./assets/brands/by.png",
+        "tagline": "国民精工防盗安全门",
+        "pill": "4樘现货",
+        "art": "door",
+        "desc": "浙江永康直供，哑光灰/黑胡桃木纹极简款，隔音加厚门扇。"
+      },
+      {
+        "id": "c-pp",
+        "name": "盼盼安全门",
+        "en": "PANPAN",
+        "logo": "./assets/brands/pp.png",
+        "tagline": "经典安全 · 静音入户",
+        "pill": "3樘现货",
+        "art": "door",
+        "desc": "防撬钢质与实木复合入户门，杭州本地包拆旧安装。"
+      }
+    ],
+    "窗帘": [
+      {
+        "id": "c-ryds",
+        "name": "如鱼得水窗帘",
+        "en": "RUYIDESHUI",
+        "logo": "./assets/brands/ryds.png",
+        "tagline": "西装工艺 · 高定成品帘",
+        "pill": "5款展厅样布",
+        "art": "curtain",
+        "desc": "高端雪尼尔与进口亚麻遮光帘，高温记忆定型，自带垂直雕塑垂感。"
+      },
+      {
+        "id": "c-mlk",
+        "name": "摩力克布艺",
+        "en": "MOLIK",
+        "logo": "./assets/brands/mlk.png",
+        "tagline": "始于1982 · 整体软装布艺",
+        "pill": "4款特价",
+        "art": "curtain",
+        "desc": "主打意式素色羊绒感面料与梦幻帘，支持杭州全城上门测量安装。"
+      },
+      {
+        "id": "c-milan",
+        "name": "米兰软装",
+        "en": "MILAN",
+        "logo": "./assets/brands/milan.png",
+        "tagline": "墙布窗帘一体化配案",
+        "pill": "4款现货",
+        "art": "curtain",
+        "desc": "无缝提花墙布与同色系窗帘组合，快速统一客餐厅软装基调。"
+      }
+    ],
+    "开关": [
+      {
+        "id": "c-bull",
+        "name": "公牛",
+        "en": "BULL",
+        "logo": "./assets/brands/bull.png",
+        "tagline": "蝶翼超薄纯平大板开关",
+        "pill": "6款特价现货",
+        "art": "hardware",
+        "desc": "超薄无框磨砂灰/奶油白联体开关与轨道插座，全新工程批发现货。"
+      },
+      {
+        "id": "c-schneider",
+        "name": "施耐德电气",
+        "en": "Schneider",
+        "logo": "./assets/brands/schneider.png",
+        "tagline": "法式极简皓呈/珍铂系列",
+        "pill": "5款现货",
+        "art": "hardware",
+        "desc": "设计师最爱的无边框纯平大面板，肤感哑光不留指纹，支持零火智能。"
+      },
+      {
+        "id": "c-siemens",
+        "name": "西门子家居电气",
+        "en": "SIEMENS",
+        "logo": "./assets/brands/siemens.png",
+        "tagline": "德系极简睿致纯平开关",
+        "pill": "4款特价",
+        "art": "hardware",
+        "desc": "经典德系工业极简线条，阻燃PC材质，多联框无缝拼接。"
+      }
+    ],
+    "地脚线": [
+      {
+        "id": "c-der",
+        "name": "德尔地材与踢脚线",
+        "en": "DER",
+        "logo": "./assets/brands/der.png",
+        "tagline": "极窄铝合金 & 实木配套线",
+        "pill": "5款现货直发",
+        "art": "floor",
+        "desc": "上市公司德尔原厂配套踢脚线系统，涵盖 3cm 极窄拉丝黑金属线与隐藏发光灯槽线。"
+      },
+      {
+        "id": "c-tubao",
+        "name": "兔宝宝实木踢脚线",
+        "en": "TUBAO",
+        "logo": "./assets/brands/tubao.png",
+        "tagline": "黑胡桃 / 白橡实木收口线",
+        "pill": "4款现货",
+        "art": "floor",
+        "desc": "与木门及地板精准对色，ENF 级纯实木烘干不变形，支持杭州同城快发与定制收口。"
+      }
+    ],
+    "淋浴房": [
+      {
+        "id": "c-deli",
+        "name": "德立淋浴房",
+        "en": "DELICACY",
+        "logo": "./assets/brands/deli.png",
+        "tagline": "极窄全景无框钢化淋浴房",
+        "pill": "3套展厅样",
+        "art": "sanitary",
+        "desc": "汽车级3C认证超白防爆玻璃，哑黑/枪灰极窄型材，闭店样套大幅让利。"
+      },
+      {
+        "id": "c-lens",
+        "name": "朗斯家居",
+        "en": "LENS",
+        "logo": "./assets/brands/lens.png",
+        "tagline": "高端定制极简隔断",
+        "pill": "3套特价",
+        "art": "sanitary",
+        "desc": "一字型与钻石型全景门，静音不锈钢滑轮，支持杭州非标定制复尺。"
+      }
+    ],
+    "断桥窗": [
+      {
+        "id": "c-hp2",
+        "name": "皇派门窗",
+        "en": "PHONPA",
+        "logo": "./assets/brands/hp.png",
+        "tagline": "高端隔音断桥铝系统窗",
+        "pill": "4款特价样窗",
+        "art": "window",
+        "desc": "115断桥多腔体隔热型材，三玻两腔中空充氩气，临街降噪 42dB。"
+      },
+      {
+        "id": "c-xhx",
+        "name": "新豪轩门窗",
+        "en": "XINHAOXUAN",
+        "logo": "./assets/brands/xhx.png",
+        "tagline": "极窄全景落地封窗系统",
+        "pill": "3款直供",
+        "art": "window",
+        "desc": "高颜值隐藏排水系统窗与内开内倒窗，江景大平层落地封窗利器。"
+      }
+    ]
+  },
+  "featuredProducts": [
+    {
+      "id": "F-101",
+      "kind": "furniture",
+      "category": "沙发",
+      "l1": "沙发",
+      "l2": "模块/异形沙发",
+      "style": "意式极简",
+      "brandId": "mall-sofa",
+      "brandName": "西湖展厅闭店清样",
+      "title": "意式极简云朵模块沙发 3.2m",
+      "cover": "./assets/products/sofa.jpg",
+      "images": [
+        "./assets/products/sofa.jpg",
+        "./assets/products/sofa_cream.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 仅1套",
+      "price": 5800,
+      "origPrice": 18800,
+      "unit": "套",
+      "dimensions": "3200×1050×760mm",
+      "material": "意大利头层磨砂牛皮 + 鹅绒",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "西湖区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "杭州西湖展厅现货 1套",
+      "elevator": "双模块可拆装，普通电梯直入",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "展厅陈列4个月实物，右扶手边缘轻微自然包浆，无破损，明天可约看样送装",
+      "inspect": [
+        {
+          "label": "皮面实拍",
+          "text": "意大利头层焦糖磨砂牛皮，原相机自然光下绒感细腻，坐垫回弹饱满。"
+        },
+        {
+          "label": "收口工艺",
+          "text": "双针明线工整无跳线，内框实木结构稳固无异响。"
+        },
+        {
+          "label": "成色说明",
+          "text": "闭店展厅实摆 4 个月，整体成色 96 新，杭州同城次日可配车入户。"
+        }
+      ],
+      "createdAt": 1733200000000
+    },
+    {
+      "id": "F-102",
+      "kind": "furniture",
+      "category": "餐桌餐椅",
+      "l1": "餐桌餐椅",
+      "l2": "岩板/奢石餐桌",
+      "style": "意式极简",
+      "brandId": "mall-table",
+      "brandName": "滨江第六空间撤样",
+      "title": "天然罗马洞石雕塑双柱餐桌 2.0m",
+      "cover": "./assets/products/table.jpg",
+      "images": [
+        "./assets/products/table.jpg",
+        "./assets/products/coffee_table.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 仅1张",
+      "price": 3600,
+      "origPrice": 11200,
+      "unit": "张",
+      "dimensions": "2000×950×750mm",
+      "material": "意大利天然米白洞石 · 哑光封孔",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "滨江区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "滨江展厅现货 1张",
+      "elevator": "桌面与双柱分体拆装，货梯无忧",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "天然米白洞石浅封孔工艺，已做防渗抗污处理，可约现场核验石材肌理",
+      "inspect": [
+        {
+          "label": "石材肌理",
+          "text": "天然洞石温润哑光毛孔保留自然，表面做过纳米封孔不渗油污。"
+        },
+        {
+          "label": "承重结构",
+          "text": "双柱内嵌加厚钢板连接件，台面稳固无晃动。"
+        },
+        {
+          "label": "成色说明",
+          "text": "石柱底部内侧有 1 处约 5mm 轻微磕痕，正常摆放角度完全隐蔽。"
+        }
+      ],
+      "createdAt": 1733180000000
+    },
+    {
+      "id": "F-103",
+      "kind": "furniture",
+      "category": "沙发",
+      "l1": "沙发",
+      "l2": "转角/贵妃位",
+      "style": "侘寂奶油",
+      "brandId": "mall-sofa2",
+      "brandName": "富阳源头厂现货",
+      "title": "意式奶杏羊绒弧形转角沙发 3.4m",
+      "cover": "./assets/products/sofa_cream.jpg",
+      "images": [
+        "./assets/products/sofa_cream.jpg",
+        "./assets/products/sofa.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "展厅现货",
+      "price": 6400,
+      "origPrice": 16800,
+      "unit": "套",
+      "dimensions": "3400×1100×740mm",
+      "material": "进口奶杏羊绒布 + 高回弹海绵",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "富阳区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "富阳展厅现货 2套（可改尺寸）",
+      "elevator": "三段分体可拆装入梯",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "全新未拆封展厅备货，支持现场看面料色卡，杭州48小时专车送装",
+      "inspect": [
+        {
+          "label": "面料触感",
+          "text": "高克重防猫抓奶杏羊绒布，透气不闷热，污渍湿布轻擦即净。"
+        },
+        {
+          "label": "全新状态",
+          "text": "原厂木架护角包装，无瑕疵，可配同色抱枕3个。"
+        }
+      ],
+      "createdAt": 1733160000000
+    },
+    {
+      "id": "F-104",
+      "kind": "furniture",
+      "category": "床与床垫",
+      "l1": "床与床垫",
+      "l2": "悬浮床",
+      "style": "北欧原木",
+      "brandId": "mall-bed",
+      "brandName": "萧山实木定制馆",
+      "title": "北美FAS级黑胡桃木悬浮双人床",
+      "cover": "./assets/products/bed.jpg",
+      "images": [
+        "./assets/products/bed.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 现货3张",
+      "price": 3280,
+      "origPrice": 8900,
+      "unit": "张",
+      "dimensions": "2160×1920×960mm（适配1.8×2.0m）",
+      "material": "北美FAS黑胡桃全实木 · 木蜡油",
+      "status": "库存",
+      "pricePromise": "出厂价",
+      "district": "萧山区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "萧山仓全新现货 3张",
+      "elevator": "全平板拆装，老小区电梯轻松进",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "全实木大板直拼无贴皮，配加厚静音排骨架，不含床垫",
+      "inspect": [
+        {
+          "label": "实木工艺",
+          "text": "北美FAS级黑胡桃直拼大板，德国欧诗木环保木蜡油涂装零异味。"
+        },
+        {
+          "label": "悬浮结构",
+          "text": "内收加厚承重床脚，视觉真悬浮且扫地机器人自由穿行。"
+        }
+      ],
+      "createdAt": 1733150000000
+    },
+    {
+      "id": "F-105",
+      "kind": "furniture",
+      "category": "单椅休闲椅",
+      "l1": "单椅休闲椅",
+      "l2": "设计师单椅",
+      "style": "中古风",
+      "brandId": "mall-chair",
+      "brandName": "滨江展厅孤品",
+      "title": "包豪斯中古马鞍皮休闲单椅",
+      "cover": "./assets/products/chair.jpg",
+      "images": [
+        "./assets/products/chair.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 仅2把",
+      "price": 1380,
+      "origPrice": 4800,
+      "unit": "把",
+      "dimensions": "780×820×760mm",
+      "material": "黑胡桃热压弯木 + 植鞣马鞍皮",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "滨江区",
+      "services": [
+        "自提"
+      ],
+      "stock": "滨江展厅现货 2把",
+      "elevator": "轻量整装，普通轿车可拉",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "展厅静态展示样椅，焦糖马鞍皮质感极佳，书房/客厅点睛单品",
+      "inspect": [
+        {
+          "label": "弯木弧度",
+          "text": "一体热压黑胡桃木背壳，边角手工打磨圆润。"
+        },
+        {
+          "label": "成色说明",
+          "text": "金属脚底部轻微落地细痕，皮面完好如新。"
+        }
+      ],
+      "createdAt": 1733140000000
+    },
+    {
+      "id": "F-106",
+      "kind": "furniture",
+      "category": "柜类收纳",
+      "l1": "柜类收纳",
+      "l2": "餐边柜",
+      "style": "中古风",
+      "brandId": "mall-sideboard",
+      "brandName": "萧山木作馆",
+      "title": "黑胡桃长虹玻璃中古餐边柜 1.6m",
+      "cover": "./assets/products/sideboard.jpg",
+      "images": [
+        "./assets/products/sideboard.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "展厅现货",
+      "price": 2450,
+      "origPrice": 6800,
+      "unit": "件",
+      "dimensions": "1600×420×820mm",
+      "material": "北美黑胡桃 + 5mm超白长虹玻璃",
+      "status": "库存",
+      "pricePromise": "出厂价",
+      "district": "萧山区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "杭州仓全新现货 4件",
+      "elevator": "柜脚可拆，常规电梯直入",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "内置海蒂诗缓冲铰链与实心黄铜拉手，现货次日送装",
+      "inspect": [
+        {
+          "label": "超白玻璃",
+          "text": "5mm 钢化超白长虹玻璃透亮不泛绿，隔板高度可调。"
+        },
+        {
+          "label": "全新状态",
+          "text": "原厂防震木架直发，杭州同城次日安排送货入户。"
+        }
+      ],
+      "createdAt": 1733130000000
+    },
+    {
+      "id": "F-107",
+      "kind": "furniture",
+      "category": "软装摆件",
+      "l1": "软装摆件",
+      "l2": "手工地毯",
+      "style": "侘寂奶油",
+      "brandId": "mall-rug",
+      "brandName": "西湖软装撤样",
+      "title": "新西兰手工枪刺羊毛肌理地毯",
+      "cover": "./assets/products/rug.jpg",
+      "images": [
+        "./assets/products/rug.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 仅1张",
+      "price": 1580,
+      "origPrice": 5600,
+      "unit": "张",
+      "dimensions": "2000×3000mm（毛高14mm）",
+      "material": "100%新西兰原色羊毛 + 纯棉底背",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "西湖区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "西湖展厅现货 1张",
+      "elevator": "卷装便携，同城闪送2小时达",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "样板间拍摄后已完成专业干洗与无尘封装，拿到即可铺设",
+      "inspect": [
+        {
+          "label": "羊毛密度",
+          "text": "手工高低圈绒立体肌理，赤脚踩感厚实软糯。"
+        },
+        {
+          "label": "洁净说明",
+          "text": "专业干洗封装，无掉毛异味。"
+        }
+      ],
+      "createdAt": 1733120000000
+    },
+    {
+      "id": "F-108",
+      "kind": "furniture",
+      "category": "沙发",
+      "l1": "沙发",
+      "l2": "单人沙发",
+      "style": "意式极简",
+      "brandId": "mall-single",
+      "brandName": "西湖展厅闭店清样",
+      "title": "意式奶油云朵单人沙发 1.1m",
+      "cover": "./assets/products/sofa_single.jpg",
+      "images": [
+        "./assets/products/sofa_single.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "已售",
+      "price": 1680,
+      "origPrice": 5200,
+      "unit": "张",
+      "dimensions": "1100×960×720mm",
+      "material": "奶油科技绒 + 实木框架",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "西湖区",
+      "services": [
+        "自提"
+      ],
+      "stock": "已售罄",
+      "elevator": "轻量整装，普通电梯直入",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": true,
+      "spotNote": "展厅孤品已被预定，可找合作工厂做同款（约15天交期）。",
+      "inspect": [
+        {
+          "label": "工艺细节",
+          "text": "高弹海绵+实木框架，支持联系源头软体工厂按尺寸复刻。"
+        }
+      ],
+      "createdAt": 1733110000000
+    },
+    {
+      "id": "F-109",
+      "kind": "furniture",
+      "category": "沙发",
+      "l1": "沙发",
+      "l2": "双人/三人直排",
+      "style": "侘寂奶油",
+      "brandId": "mall-sofa3",
+      "brandName": "拱墅仓现货",
+      "title": "侘寂风亚麻布艺三人直排沙发 2.6m",
+      "cover": "./assets/products/sofa_cream.jpg",
+      "images": [
+        "./assets/products/sofa_cream.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 现货2套",
+      "price": 3980,
+      "origPrice": 9800,
+      "unit": "套",
+      "dimensions": "2600×980×750mm",
+      "material": "亚麻混纺布 + 高回弹海绵",
+      "status": "库存",
+      "pricePromise": "低于出厂价",
+      "district": "拱墅区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "拱墅仓现货 2套",
+      "elevator": "两段可拆装，普通电梯直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "展厅陈列 2 个月，面料可拆洗，杭州次日送装。",
+      "inspect": [
+        {
+          "label": "面料说明",
+          "text": "棉麻混纺亲肤透气，外套全拆洗设计。"
+        }
+      ],
+      "createdAt": 1733105000000
+    },
+    {
+      "id": "F-110",
+      "kind": "furniture",
+      "category": "茶几电视柜",
+      "l1": "茶几电视柜",
+      "l2": "客厅茶几",
+      "style": "意式极简",
+      "brandId": "mall-tea",
+      "brandName": "滨江第六空间撤样",
+      "title": "岩板圆形双层茶几 Ø900",
+      "cover": "./assets/products/coffee_table.jpg",
+      "images": [
+        "./assets/products/coffee_table.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 现货3张",
+      "price": 1280,
+      "origPrice": 3600,
+      "unit": "张",
+      "dimensions": "Ø900×420mm",
+      "material": "意大利岩板 + 碳钢烤漆",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "滨江区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "滨江展厅现货 3张",
+      "elevator": "台面可分离，普通电梯轻松进",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "展厅静态样几，台面零划痕，适配意式极简/轻奢客厅。",
+      "inspect": [
+        {
+          "label": "台面工艺",
+          "text": "意大利哑光岩板耐刮耐高温，双层收纳更实用。"
+        }
+      ],
+      "createdAt": 1733100000000
+    },
+    {
+      "id": "F-111",
+      "kind": "furniture",
+      "category": "书房家具",
+      "l1": "书房家具",
+      "l2": "实木书桌",
+      "style": "北欧原木",
+      "brandId": "mall-desk",
+      "brandName": "萧山实木定制馆",
+      "title": "北美白橡实木书桌 1.6m",
+      "cover": "./assets/products/desk.jpg",
+      "images": [
+        "./assets/products/desk.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "全新现货",
+      "price": 2680,
+      "origPrice": 5400,
+      "unit": "张",
+      "dimensions": "1600×750×750mm",
+      "material": "北美白橡实木 · 木蜡油",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "萧山区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "萧山仓全新现货 2张（可改尺寸）",
+      "elevator": "桌腿可拆，轻松进电梯",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "隐藏走线槽设计，支持改长度与定制双人长书桌。",
+      "inspect": [
+        {
+          "label": "实木大板",
+          "text": "北美白橡直拼工艺，边缘圆角打磨，环保木蜡油涂装。"
+        }
+      ],
+      "createdAt": 1733095000000
+    },
+    {
+      "id": "F-112",
+      "kind": "furniture",
+      "category": "沙发",
+      "l1": "沙发",
+      "l2": "单人沙发",
+      "style": "中古风",
+      "brandId": "mall-single2",
+      "brandName": "上城展厅孤品",
+      "title": "设计师弧形单人沙发椅",
+      "cover": "./assets/products/sofa_single.jpg",
+      "images": [
+        "./assets/products/sofa_single.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 仅2张",
+      "price": 1980,
+      "origPrice": 4600,
+      "unit": "张",
+      "dimensions": "820×790×740mm",
+      "material": "羊羔绒 + 黑胡桃脚",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "上城区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "上城展厅现货 2张",
+      "elevator": "整装轻量，普通电梯直入",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "展厅轻度展示，坐感包裹性强，小户型客厅/卧室角位利器。",
+      "inspect": [
+        {
+          "label": "面料细节",
+          "text": "高密度羊羔绒软糯耐磨，黑胡桃实木脚收口扎实。"
+        }
+      ],
+      "createdAt": 1733090000000
+    },
+    {
+      "id": "M-201",
+      "kind": "material",
+      "category": "瓷砖",
+      "brandId": "b-eagle",
+      "brandName": "鹰牌陶瓷",
+      "title": "鹰牌 750×1500 微水泥柔光连纹大板",
+      "cover": "./assets/products/tile.jpg",
+      "images": [
+        "./assets/products/tile.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 同批48㎡",
+      "price": 58,
+      "origPrice": 192,
+      "unit": "㎡",
+      "dimensions": "750×1500×9mm",
+      "material": "佛山全瓷通体胚 · 15°柔光釉",
+      "status": "库存",
+      "pricePromise": "低于出厂价",
+      "district": "余杭区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "杭州仓同缸号现货 48㎡",
+      "elevator": "木架打托，货梯可直入",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "佛山原厂优等品工程尾批，同批次无色差，适合客餐厅通铺",
+      "inspect": [
+        {
+          "label": "釉面反光",
+          "text": "15° 极细柔光质感，斜角打光无水波纹，耐污防滑易打理。"
+        },
+        {
+          "label": "同批保障",
+          "text": "整托原箱未拆封，同一缸号出窑，杜绝色差隐患。"
+        }
+      ],
+      "createdAt": 1733190000000
+    },
+    {
+      "id": "M-202",
+      "kind": "material",
+      "category": "卫浴",
+      "brandId": "b-arrow",
+      "brandName": "箭牌卫浴",
+      "title": "箭牌 无水压静音智能一体马桶",
+      "cover": "./assets/products/sanitary.jpg",
+      "images": [
+        "./assets/products/sanitary.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 仅2台",
+      "price": 1780,
+      "origPrice": 5800,
+      "unit": "台",
+      "dimensions": "680×410×460mm（305坑距）",
+      "material": "高温微晶自洁釉 · 泡沫盾",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "西湖区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "西湖展厅干摆现货 2台",
+      "elevator": "单人推车轻松入梯",
+      "canDisassemble": true,
+      "canCustom": false,
+      "soldOut": false,
+      "spotNote": "展厅仅通电演示翻盖，从未通水使用，原装遥控与法兰配件齐全",
+      "inspect": [
+        {
+          "label": "未通水样机",
+          "text": "全新干摆展厅样机，釉面洁白无水渍，现场可通电测全部功能。"
+        },
+        {
+          "label": "交付说明",
+          "text": "无原厂外纸箱，杭州同城提供防震保护次日送达。"
+        }
+      ],
+      "createdAt": 1733170000000
+    },
+    {
+      "id": "C-301",
+      "kind": "custom",
+      "category": "整案定制",
+      "brandId": "c-oppolia",
+      "brandName": "欧铂丽",
+      "title": "欧铂丽 极简肤感PET整墙衣帽间（展厅样柜）",
+      "cover": "./assets/products/cabinet.jpg",
+      "images": [
+        "./assets/products/cabinet.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 展厅清样",
+      "price": 9800,
+      "origPrice": 28600,
+      "unit": "整套",
+      "dimensions": "总宽 3600×高 2450×深 600mm",
+      "material": "ENF级板材 + 进口肤感PET + 铝框玻璃门",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "西湖区",
+      "services": [
+        "支持配送"
+      ],
+      "stock": "西湖展厅现货 1套（可拆改尺寸）",
+      "elevator": "模块拆板运输，可入电梯",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "含内置感应灯带、百隆缓冲铰链与首饰抽屉，支持按新工地微调收口",
+      "inspect": [
+        {
+          "label": "板材与封边",
+          "text": "PUR 激光级无痕封边，哑光肤感奶白面板抗指纹。"
+        },
+        {
+          "label": "拆改支持",
+          "text": "杭州本地专业安装师傅免费上门复尺并安排拆移安装。"
+        }
+      ],
+      "createdAt": 1733165000000
+    },
+    {
+      "id": "C-302",
+      "kind": "custom",
+      "category": "整案定制",
+      "brandId": "c-schmidt",
+      "brandName": "司米",
+      "title": "司米 法式轻奢烤漆岛台餐边柜组合",
+      "cover": "./assets/products/cabinet.jpg",
+      "images": [
+        "./assets/products/cabinet.jpg"
+      ],
+      "isSpecial": true,
+      "badge": "特价 · 仅1套",
+      "price": 11200,
+      "origPrice": 32800,
+      "unit": "整套",
+      "dimensions": "总宽 3200×高 2400mm（含1.6m岩板岛台）",
+      "material": "进口爱格板 + 哑光烤漆 + 9mm岩板",
+      "status": "展厅样品",
+      "pricePromise": "低于出厂价",
+      "district": "滨江区",
+      "services": [
+        "支持配送"
+      ],
+      "stock": "滨江展厅清样 1套",
+      "elevator": "分体拆装运输",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "闭店撤场实物样套，成色如新，自带高定嵌入式轨道插座与灯带",
+      "inspect": [
+        {
+          "label": "五金配置",
+          "text": "全套进口阻尼五金，玻璃高柜配暖白 3000K 隐藏层板灯。"
+        },
+        {
+          "label": "成色说明",
+          "text": "展厅轻度展示，门板无划痕，含现场专业拆装服务。"
+        }
+      ],
+      "createdAt": 1733155000000
+    }
+  ],
+  "factories": [
+    {
+      "id": "fa-fy",
+      "name": "富阳东洲软体沙发厂",
+      "craft": "软体沙发厂",
+      "loc": "杭州·富阳东洲",
+      "district": "富阳区",
+      "lead": "15-20天交付",
+      "moq": "1件起订",
+      "warranty": "框架5年 · 海绵3年",
+      "cover": "./assets/products/factory_sofa.jpg",
+      "gallery": [
+        "./assets/products/factory_sofa.jpg",
+        "./assets/products/sofa.jpg",
+        "./assets/products/sofa_cream.jpg"
+      ],
+      "tags": [
+        "1件起订",
+        "支持来图定制",
+        "免费寄色板",
+        "支持带客看厂"
+      ],
+      "skills": [
+        "头层牛皮",
+        "羊绒布艺",
+        "可改尺寸"
+      ],
+      "desc": "专注意式极简与奶油风软体沙发 12 年，自有裁床与打版团队，进口头层牛皮与防猫抓羊绒布常年备货，支持设计师按图纸改尺寸、换面料。",
+      "works": [
+        {
+          "id": "FA-401",
+          "title": "意式模块云朵沙发（可改尺寸）",
+          "cover": "./assets/products/sofa.jpg",
+          "price": 5200,
+          "origPrice": 12800,
+          "unit": "套",
+          "dimensions": "2600-3600×1050×760mm",
+          "material": "意大利头层磨砂牛皮 + 鹅绒",
+          "l1": "沙发",
+          "l2": "模块/异形沙发",
+          "style": "意式极简",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "富阳区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-402",
+          "title": "奶杏羊绒弧形转角沙发",
+          "cover": "./assets/products/sofa_cream.jpg",
+          "price": 4600,
+          "origPrice": 11200,
+          "unit": "套",
+          "dimensions": "3400×1100×740mm",
+          "material": "防猫抓羊绒布 + 高回弹海绵",
+          "l1": "沙发",
+          "l2": "转角/贵妃位",
+          "style": "侘寂奶油",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "富阳区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-403",
+          "title": "意式弧形羊羔绒单人沙发椅",
+          "cover": "./assets/products/sofa_single.jpg",
+          "price": 1480,
+          "origPrice": 3800,
+          "unit": "张",
+          "dimensions": "820×790×740mm",
+          "material": "羊羔绒 + 实木稳固脚",
+          "l1": "沙发",
+          "l2": "单人沙发",
+          "style": "侘寂奶油",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "富阳区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa-xs",
+      "name": "萧山木作实木家具厂",
+      "craft": "实木家具厂",
+      "loc": "杭州·萧山",
+      "district": "萧山区",
+      "lead": "20-25天交付",
+      "moq": "1件起订",
+      "warranty": "结构5年",
+      "cover": "./assets/products/factory_wood.jpg",
+      "gallery": [
+        "./assets/products/factory_wood.jpg",
+        "./assets/products/bed.jpg",
+        "./assets/products/sideboard.jpg"
+      ],
+      "tags": [
+        "1件起订",
+        "支持来图定制",
+        "支持带客看厂"
+      ],
+      "skills": [
+        "北美黑胡桃",
+        "北美白橡",
+        "木蜡油涂装"
+      ],
+      "desc": "专注北美 FAS 级黑胡桃与白橡大板直拼工艺，德国欧诗木环保木蜡油涂装，擅长实木床、书桌、餐边柜，支持按户型图纸非标改尺寸。",
+      "works": [
+        {
+          "id": "FA-404",
+          "title": "黑胡桃全实木悬浮双人床",
+          "cover": "./assets/products/bed.jpg",
+          "price": 2980,
+          "origPrice": 7600,
+          "unit": "张",
+          "dimensions": "2160×1920×960mm",
+          "material": "北美FAS黑胡桃全实木",
+          "l1": "床与床垫",
+          "l2": "悬浮床",
+          "style": "北欧原木",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "萧山区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-405",
+          "title": "北美白橡实木书桌 1.6m",
+          "cover": "./assets/products/desk.jpg",
+          "price": 2380,
+          "origPrice": 5200,
+          "unit": "张",
+          "dimensions": "1600×750×750mm",
+          "material": "北美白橡实木 · 木蜡油",
+          "l1": "书房家具",
+          "l2": "实木书桌",
+          "style": "北欧原木",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "萧山区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-406",
+          "title": "黑胡桃长虹玻璃餐边柜 1.6m",
+          "cover": "./assets/products/sideboard.jpg",
+          "price": 2150,
+          "origPrice": 5800,
+          "unit": "件",
+          "dimensions": "1600×420×820mm",
+          "material": "黑胡桃 + 5mm超白长虹玻璃",
+          "l1": "柜类收纳",
+          "l2": "餐边柜",
+          "style": "中古风",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "萧山区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa-dq",
+      "name": "德清整木全屋木作厂",
+      "craft": "全屋木作厂",
+      "loc": "湖州·德清（距杭40分钟）",
+      "district": "余杭区",
+      "lead": "25-35天交付",
+      "moq": "按平方起订",
+      "warranty": "五金5年 · 板材终身",
+      "cover": "./assets/products/cabinet.jpg",
+      "gallery": [
+        "./assets/products/cabinet.jpg",
+        "./assets/products/teahouse.jpg",
+        "./assets/products/door.jpg"
+      ],
+      "tags": [
+        "支持来图定制",
+        "免费寄色板",
+        "支持带客看厂"
+      ],
+      "skills": [
+        "实木护墙",
+        "衣帽间",
+        "茶室博古架"
+      ],
+      "desc": "杭嘉湖源头全屋木作与高定护墙工厂，激光 PUR 封边与实木油漆双产线，支持全案衣帽间、岛台餐边柜、宋韵茶室落地，杭州免费上门复尺。",
+      "works": [
+        {
+          "id": "FA-407",
+          "title": "极简肤感PET整墙衣帽间",
+          "cover": "./assets/products/cabinet.jpg",
+          "price": 1680,
+          "origPrice": 3600,
+          "unit": "延米",
+          "dimensions": "按延米报价 · 通顶2.8m内",
+          "material": "ENF级板材 + 进口肤感门板",
+          "l1": "柜类收纳",
+          "l2": "书柜/展示柜",
+          "style": "意式极简",
+          "status": "新货",
+          "pricePromise": "出厂价+服务费",
+          "district": "余杭区",
+          "services": [
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-408",
+          "title": "宋韵原木茶室博古架",
+          "cover": "./assets/products/teahouse.jpg",
+          "price": 3200,
+          "origPrice": 7800,
+          "unit": "套",
+          "dimensions": "2400×380×2200mm",
+          "material": "北美白橡实木 + 暖光灯槽",
+          "l1": "柜类收纳",
+          "l2": "书柜/展示柜",
+          "style": "北欧原木",
+          "status": "新货",
+          "pricePromise": "出厂价+服务费",
+          "district": "余杭区",
+          "services": [
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-409",
+          "title": "轻奢岛台餐边柜组合 2.8m",
+          "cover": "./assets/products/cabinet.jpg",
+          "price": 4800,
+          "origPrice": 12600,
+          "unit": "套",
+          "dimensions": "2800×900×900mm",
+          "material": "哑光烤漆 + 9mm岩板台面",
+          "l1": "柜类收纳",
+          "l2": "餐边柜",
+          "style": "现代轻奢",
+          "status": "新货",
+          "pricePromise": "出厂价+服务费",
+          "district": "余杭区",
+          "services": [
+            "支持配送"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa-hn",
+      "name": "海宁岩板奢石厂",
+      "craft": "岩板/奢石厂",
+      "loc": "嘉兴·海宁（紧邻临平）",
+      "district": "临平区",
+      "lead": "10-15天交付",
+      "moq": "1件起订",
+      "warranty": "台面3年",
+      "cover": "./assets/products/factory_stone.jpg",
+      "gallery": [
+        "./assets/products/factory_stone.jpg",
+        "./assets/products/table.jpg",
+        "./assets/products/coffee_table.jpg"
+      ],
+      "tags": [
+        "1件起订",
+        "免费寄色板",
+        "支持带客看厂"
+      ],
+      "skills": [
+        "岩板切割",
+        "洞石封孔",
+        "异形加工"
+      ],
+      "desc": "进口岩板与天然罗马洞石深加工源头厂，擅长雕塑餐桌、异形茶几、壁炉与岩板台面加工，支持免费寄送石材小样确认纹理。",
+      "works": [
+        {
+          "id": "FA-410",
+          "title": "意大利岩板雕塑双柱餐桌 2.0m",
+          "cover": "./assets/products/table.jpg",
+          "price": 3200,
+          "origPrice": 8600,
+          "unit": "张",
+          "dimensions": "2000×950×750mm",
+          "material": "意大利12mm岩板 + 实木柱基",
+          "l1": "餐桌餐椅",
+          "l2": "岩板/奢石餐桌",
+          "style": "意式极简",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "临平区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-411",
+          "title": "岩板圆形双层客厅茶几 Ø900",
+          "cover": "./assets/products/coffee_table.jpg",
+          "price": 1180,
+          "origPrice": 3200,
+          "unit": "张",
+          "dimensions": "Ø900×420mm",
+          "material": "雪山白岩板 + 碳钢烤漆底座",
+          "l1": "茶几电视柜",
+          "l2": "客厅茶几",
+          "style": "意式极简",
+          "status": "库存",
+          "pricePromise": "出厂价",
+          "district": "临平区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-412",
+          "title": "天然米白洞石悬浮电视柜 2.2m",
+          "cover": "./assets/products/sideboard.jpg",
+          "price": 2680,
+          "origPrice": 6800,
+          "unit": "件",
+          "dimensions": "2200×400×350mm",
+          "material": "意大利米白洞石 · 哑光封孔",
+          "l1": "茶几电视柜",
+          "l2": "悬浮电视柜",
+          "style": "侘寂奶油",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "临平区",
+          "services": [
+            "支持配送"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa-aj",
+      "name": "安吉灯饰软装厂",
+      "craft": "灯饰/软装厂",
+      "loc": "湖州·安吉（距杭50分钟）",
+      "district": "余杭区",
+      "lead": "7-12天交付",
+      "moq": "1件起订",
+      "warranty": "电器1年",
+      "cover": "./assets/products/rug.jpg",
+      "gallery": [
+        "./assets/products/rug.jpg",
+        "./assets/products/light.jpg",
+        "./assets/products/chair.jpg"
+      ],
+      "tags": [
+        "1件起订",
+        "支持来图定制",
+        "免费寄色板"
+      ],
+      "skills": [
+        "手工地毯",
+        "艺术灯具",
+        "设计师单椅"
+      ],
+      "desc": "手工枪刺羊毛地毯、云石吊灯与设计师休闲单椅源头厂，适合全案软装快速补位，1 件起订且支持按配色方案定制尺寸与花色。",
+      "works": [
+        {
+          "id": "FA-413",
+          "title": "新西兰手工枪刺羊毛地毯 2.4×3m",
+          "cover": "./assets/products/rug.jpg",
+          "price": 2480,
+          "origPrice": 6200,
+          "unit": "张",
+          "dimensions": "2400×3000mm",
+          "material": "100%新西兰原色羊毛",
+          "l1": "软装摆件",
+          "l2": "手工地毯",
+          "style": "侘寂奶油",
+          "status": "新货",
+          "pricePromise": "出厂价",
+          "district": "余杭区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-414",
+          "title": "奶油肌理手工地毯 2×3m（可改色）",
+          "cover": "./assets/products/rug.jpg",
+          "price": 1680,
+          "origPrice": 4200,
+          "unit": "张",
+          "dimensions": "2000×3000mm",
+          "material": "新西兰羊毛混纺",
+          "l1": "软装摆件",
+          "l2": "手工地毯",
+          "style": "侘寂奶油",
+          "status": "库存",
+          "pricePromise": "出厂价",
+          "district": "余杭区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        },
+        {
+          "id": "FA-415",
+          "title": "包豪斯中古设计师单椅（可换皮）",
+          "cover": "./assets/products/chair.jpg",
+          "price": 1280,
+          "origPrice": 3600,
+          "unit": "把",
+          "dimensions": "780×820×760mm",
+          "material": "黑胡桃热压弯木 + 植鞣皮",
+          "l1": "单椅休闲椅",
+          "l2": "设计师单椅",
+          "style": "中古风",
+          "status": "库存",
+          "pricePromise": "出厂价",
+          "district": "余杭区",
+          "services": [
+            "自提",
+            "支持配送"
+          ]
+        }
+      ]
+    }
+  ],
+  "factoryProducts": [
+    {
+      "id": "FA-401",
+      "kind": "factory",
+      "category": "软体沙发厂",
+      "factoryId": "fa-fy",
+      "brandId": "fa-fy",
+      "brandName": "富阳东洲软体沙发厂",
+      "title": "意式模块云朵沙发（可改尺寸）",
+      "cover": "./assets/products/sofa.jpg",
+      "images": [
+        "./assets/products/sofa.jpg",
+        "./assets/products/factory_sofa.jpg",
+        "./assets/products/sofa_cream.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 5200,
+      "origPrice": 12800,
+      "unit": "套",
+      "dimensions": "2600-3600×1050×760mm",
+      "material": "意大利头层磨砂牛皮 + 鹅绒",
+      "l1": "沙发",
+      "l2": "模块/异形沙发",
+      "style": "意式极简",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "富阳区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 15-20天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "头层牛皮、羊绒布艺、可改尺寸，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，15-20天交付，框架5年 · 海绵3年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-402",
+      "kind": "factory",
+      "category": "软体沙发厂",
+      "factoryId": "fa-fy",
+      "brandId": "fa-fy",
+      "brandName": "富阳东洲软体沙发厂",
+      "title": "奶杏羊绒弧形转角沙发",
+      "cover": "./assets/products/sofa_cream.jpg",
+      "images": [
+        "./assets/products/sofa_cream.jpg",
+        "./assets/products/factory_sofa.jpg",
+        "./assets/products/sofa.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 4600,
+      "origPrice": 11200,
+      "unit": "套",
+      "dimensions": "3400×1100×740mm",
+      "material": "防猫抓羊绒布 + 高回弹海绵",
+      "l1": "沙发",
+      "l2": "转角/贵妃位",
+      "style": "侘寂奶油",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "富阳区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 15-20天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "头层牛皮、羊绒布艺、可改尺寸，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，15-20天交付，框架5年 · 海绵3年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-403",
+      "kind": "factory",
+      "category": "软体沙发厂",
+      "factoryId": "fa-fy",
+      "brandId": "fa-fy",
+      "brandName": "富阳东洲软体沙发厂",
+      "title": "意式弧形羊羔绒单人沙发椅",
+      "cover": "./assets/products/sofa_single.jpg",
+      "images": [
+        "./assets/products/sofa_single.jpg",
+        "./assets/products/factory_sofa.jpg",
+        "./assets/products/sofa.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 1480,
+      "origPrice": 3800,
+      "unit": "张",
+      "dimensions": "820×790×740mm",
+      "material": "羊羔绒 + 实木稳固脚",
+      "l1": "沙发",
+      "l2": "单人沙发",
+      "style": "侘寂奶油",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "富阳区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 15-20天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "头层牛皮、羊绒布艺、可改尺寸，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，15-20天交付，框架5年 · 海绵3年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-404",
+      "kind": "factory",
+      "category": "实木家具厂",
+      "factoryId": "fa-xs",
+      "brandId": "fa-xs",
+      "brandName": "萧山木作实木家具厂",
+      "title": "黑胡桃全实木悬浮双人床",
+      "cover": "./assets/products/bed.jpg",
+      "images": [
+        "./assets/products/bed.jpg",
+        "./assets/products/factory_wood.jpg",
+        "./assets/products/sideboard.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 2980,
+      "origPrice": 7600,
+      "unit": "张",
+      "dimensions": "2160×1920×960mm",
+      "material": "北美FAS黑胡桃全实木",
+      "l1": "床与床垫",
+      "l2": "悬浮床",
+      "style": "北欧原木",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "萧山区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 20-25天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "北美黑胡桃、北美白橡、木蜡油涂装，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，20-25天交付，结构5年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-405",
+      "kind": "factory",
+      "category": "实木家具厂",
+      "factoryId": "fa-xs",
+      "brandId": "fa-xs",
+      "brandName": "萧山木作实木家具厂",
+      "title": "北美白橡实木书桌 1.6m",
+      "cover": "./assets/products/desk.jpg",
+      "images": [
+        "./assets/products/desk.jpg",
+        "./assets/products/factory_wood.jpg",
+        "./assets/products/bed.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 2380,
+      "origPrice": 5200,
+      "unit": "张",
+      "dimensions": "1600×750×750mm",
+      "material": "北美白橡实木 · 木蜡油",
+      "l1": "书房家具",
+      "l2": "实木书桌",
+      "style": "北欧原木",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "萧山区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 20-25天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "北美黑胡桃、北美白橡、木蜡油涂装，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，20-25天交付，结构5年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-406",
+      "kind": "factory",
+      "category": "实木家具厂",
+      "factoryId": "fa-xs",
+      "brandId": "fa-xs",
+      "brandName": "萧山木作实木家具厂",
+      "title": "黑胡桃长虹玻璃餐边柜 1.6m",
+      "cover": "./assets/products/sideboard.jpg",
+      "images": [
+        "./assets/products/sideboard.jpg",
+        "./assets/products/factory_wood.jpg",
+        "./assets/products/bed.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 2150,
+      "origPrice": 5800,
+      "unit": "件",
+      "dimensions": "1600×420×820mm",
+      "material": "黑胡桃 + 5mm超白长虹玻璃",
+      "l1": "柜类收纳",
+      "l2": "餐边柜",
+      "style": "中古风",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "萧山区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 20-25天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "北美黑胡桃、北美白橡、木蜡油涂装，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，20-25天交付，结构5年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-407",
+      "kind": "factory",
+      "category": "全屋木作厂",
+      "factoryId": "fa-dq",
+      "brandId": "fa-dq",
+      "brandName": "德清整木全屋木作厂",
+      "title": "极简肤感PET整墙衣帽间",
+      "cover": "./assets/products/cabinet.jpg",
+      "images": [
+        "./assets/products/cabinet.jpg",
+        "./assets/products/teahouse.jpg",
+        "./assets/products/door.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 1680,
+      "origPrice": 3600,
+      "unit": "延米",
+      "dimensions": "按延米报价 · 通顶2.8m内",
+      "material": "ENF级板材 + 进口肤感门板",
+      "l1": "柜类收纳",
+      "l2": "书柜/展示柜",
+      "style": "意式极简",
+      "status": "新货",
+      "pricePromise": "出厂价+服务费",
+      "district": "余杭区",
+      "services": [
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 25-35天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "实木护墙、衣帽间、茶室博古架，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "按平方起订，25-35天交付，五金5年 · 板材终身。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-408",
+      "kind": "factory",
+      "category": "全屋木作厂",
+      "factoryId": "fa-dq",
+      "brandId": "fa-dq",
+      "brandName": "德清整木全屋木作厂",
+      "title": "宋韵原木茶室博古架",
+      "cover": "./assets/products/teahouse.jpg",
+      "images": [
+        "./assets/products/teahouse.jpg",
+        "./assets/products/cabinet.jpg",
+        "./assets/products/door.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 3200,
+      "origPrice": 7800,
+      "unit": "套",
+      "dimensions": "2400×380×2200mm",
+      "material": "北美白橡实木 + 暖光灯槽",
+      "l1": "柜类收纳",
+      "l2": "书柜/展示柜",
+      "style": "北欧原木",
+      "status": "新货",
+      "pricePromise": "出厂价+服务费",
+      "district": "余杭区",
+      "services": [
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 25-35天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "实木护墙、衣帽间、茶室博古架，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "按平方起订，25-35天交付，五金5年 · 板材终身。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-409",
+      "kind": "factory",
+      "category": "全屋木作厂",
+      "factoryId": "fa-dq",
+      "brandId": "fa-dq",
+      "brandName": "德清整木全屋木作厂",
+      "title": "轻奢岛台餐边柜组合 2.8m",
+      "cover": "./assets/products/cabinet.jpg",
+      "images": [
+        "./assets/products/cabinet.jpg",
+        "./assets/products/teahouse.jpg",
+        "./assets/products/door.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 4800,
+      "origPrice": 12600,
+      "unit": "套",
+      "dimensions": "2800×900×900mm",
+      "material": "哑光烤漆 + 9mm岩板台面",
+      "l1": "柜类收纳",
+      "l2": "餐边柜",
+      "style": "现代轻奢",
+      "status": "新货",
+      "pricePromise": "出厂价+服务费",
+      "district": "余杭区",
+      "services": [
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 25-35天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "实木护墙、衣帽间、茶室博古架，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "按平方起订，25-35天交付，五金5年 · 板材终身。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-410",
+      "kind": "factory",
+      "category": "岩板/奢石厂",
+      "factoryId": "fa-hn",
+      "brandId": "fa-hn",
+      "brandName": "海宁岩板奢石厂",
+      "title": "意大利岩板雕塑双柱餐桌 2.0m",
+      "cover": "./assets/products/table.jpg",
+      "images": [
+        "./assets/products/table.jpg",
+        "./assets/products/factory_stone.jpg",
+        "./assets/products/coffee_table.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 3200,
+      "origPrice": 8600,
+      "unit": "张",
+      "dimensions": "2000×950×750mm",
+      "material": "意大利12mm岩板 + 实木柱基",
+      "l1": "餐桌餐椅",
+      "l2": "岩板/奢石餐桌",
+      "style": "意式极简",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "临平区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 10-15天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "岩板切割、洞石封孔、异形加工，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，10-15天交付，台面3年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-411",
+      "kind": "factory",
+      "category": "岩板/奢石厂",
+      "factoryId": "fa-hn",
+      "brandId": "fa-hn",
+      "brandName": "海宁岩板奢石厂",
+      "title": "岩板圆形双层客厅茶几 Ø900",
+      "cover": "./assets/products/coffee_table.jpg",
+      "images": [
+        "./assets/products/coffee_table.jpg",
+        "./assets/products/factory_stone.jpg",
+        "./assets/products/table.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 1180,
+      "origPrice": 3200,
+      "unit": "张",
+      "dimensions": "Ø900×420mm",
+      "material": "雪山白岩板 + 碳钢烤漆底座",
+      "l1": "茶几电视柜",
+      "l2": "客厅茶几",
+      "style": "意式极简",
+      "status": "库存",
+      "pricePromise": "出厂价",
+      "district": "临平区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 10-15天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "岩板切割、洞石封孔、异形加工，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，10-15天交付，台面3年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-412",
+      "kind": "factory",
+      "category": "岩板/奢石厂",
+      "factoryId": "fa-hn",
+      "brandId": "fa-hn",
+      "brandName": "海宁岩板奢石厂",
+      "title": "天然米白洞石悬浮电视柜 2.2m",
+      "cover": "./assets/products/sideboard.jpg",
+      "images": [
+        "./assets/products/sideboard.jpg",
+        "./assets/products/factory_stone.jpg",
+        "./assets/products/table.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 2680,
+      "origPrice": 6800,
+      "unit": "件",
+      "dimensions": "2200×400×350mm",
+      "material": "意大利米白洞石 · 哑光封孔",
+      "l1": "茶几电视柜",
+      "l2": "悬浮电视柜",
+      "style": "侘寂奶油",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "临平区",
+      "services": [
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 10-15天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "岩板切割、洞石封孔、异形加工，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，10-15天交付，台面3年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-413",
+      "kind": "factory",
+      "category": "灯饰/软装厂",
+      "factoryId": "fa-aj",
+      "brandId": "fa-aj",
+      "brandName": "安吉灯饰软装厂",
+      "title": "新西兰手工枪刺羊毛地毯 2.4×3m",
+      "cover": "./assets/products/rug.jpg",
+      "images": [
+        "./assets/products/rug.jpg",
+        "./assets/products/light.jpg",
+        "./assets/products/chair.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 2480,
+      "origPrice": 6200,
+      "unit": "张",
+      "dimensions": "2400×3000mm",
+      "material": "100%新西兰原色羊毛",
+      "l1": "软装摆件",
+      "l2": "手工地毯",
+      "style": "侘寂奶油",
+      "status": "新货",
+      "pricePromise": "出厂价",
+      "district": "余杭区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 7-12天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "手工地毯、艺术灯具、设计师单椅，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，7-12天交付，电器1年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-414",
+      "kind": "factory",
+      "category": "灯饰/软装厂",
+      "factoryId": "fa-aj",
+      "brandId": "fa-aj",
+      "brandName": "安吉灯饰软装厂",
+      "title": "奶油肌理手工地毯 2×3m（可改色）",
+      "cover": "./assets/products/rug.jpg",
+      "images": [
+        "./assets/products/rug.jpg",
+        "./assets/products/light.jpg",
+        "./assets/products/chair.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 1680,
+      "origPrice": 4200,
+      "unit": "张",
+      "dimensions": "2000×3000mm",
+      "material": "新西兰羊毛混纺",
+      "l1": "软装摆件",
+      "l2": "手工地毯",
+      "style": "侘寂奶油",
+      "status": "库存",
+      "pricePromise": "出厂价",
+      "district": "余杭区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 7-12天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "手工地毯、艺术灯具、设计师单椅，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，7-12天交付，电器1年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    },
+    {
+      "id": "FA-415",
+      "kind": "factory",
+      "category": "灯饰/软装厂",
+      "factoryId": "fa-aj",
+      "brandId": "fa-aj",
+      "brandName": "安吉灯饰软装厂",
+      "title": "包豪斯中古设计师单椅（可换皮）",
+      "cover": "./assets/products/chair.jpg",
+      "images": [
+        "./assets/products/chair.jpg",
+        "./assets/products/rug.jpg",
+        "./assets/products/light.jpg"
+      ],
+      "isSpecial": false,
+      "badge": "工厂可定制",
+      "price": 1280,
+      "origPrice": 3600,
+      "unit": "把",
+      "dimensions": "780×820×760mm",
+      "material": "黑胡桃热压弯木 + 植鞣皮",
+      "l1": "单椅休闲椅",
+      "l2": "设计师单椅",
+      "style": "中古风",
+      "status": "库存",
+      "pricePromise": "出厂价",
+      "district": "余杭区",
+      "services": [
+        "自提",
+        "支持配送"
+      ],
+      "stock": "工厂接单 · 7-12天交付",
+      "elevator": "分体包装，常规电梯可直入",
+      "canDisassemble": true,
+      "canCustom": true,
+      "soldOut": false,
+      "spotNote": "源头工厂出厂价直供，支持改尺寸/换面料，下单前可申请免费寄色板确认质感。",
+      "inspect": [
+        {
+          "label": "核心工艺",
+          "text": "手工地毯、艺术灯具、设计师单椅，支持带业主提前预约到厂查看车间工艺。"
+        },
+        {
+          "label": "定制交付",
+          "text": "1件起订，7-12天交付，电器1年。"
+        }
+      ],
+      "createdAt": 1730000000000
+    }
+  ]
+}
