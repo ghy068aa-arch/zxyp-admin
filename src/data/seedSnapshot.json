@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T09:56:48.310Z",
+  "generatedAt": "2026-12-09T04:58:37.684Z",
   "constants": {
     "ROLE_TYPES": [
       {
         "key": "merchant",
         "label": "商家",
         "badge": "货盘入驻 · 自主发品",
-        "desc": "可自主发布展厅样品、库存尾批与新品，支持查看及管理已上架商品，同时可浏览全站货盘",
+        "desc": "可自主发布展厅清样、库存与工厂新货，支持查看及管理已上架商品，同时可浏览全站货盘",
         "subRoles": [
           "工厂",
           "门店样品",
@@ -160,15 +160,15 @@
       }
     ],
     "PRODUCT_STATUS_OPTIONS": [
-      "展厅样品",
+      "展厅清样",
       "库存",
-      "新货",
-      "其它"
+      "工厂新货"
     ],
     "PRICE_PROMISE_OPTIONS": [
       "低于出厂价",
       "出厂价",
-      "出厂价+服务费"
+      "出厂价+运费",
+      "成本价"
     ],
     "HANGZHOU_DISTRICTS": [
       "上城区",
@@ -248,7 +248,7 @@
     ],
     "ADVISOR_INFO": {
       "name": "陈顾问 · 杭州选材专员",
-      "wechatId": "ZXYP_Hangzhou01",
+      "wechatId": "MZH_Hangzhou01",
       "phone": "138-5710-8899",
       "hours": "09:00 - 21:00（60秒响应 · 现场拍细节）"
     }
@@ -1618,7 +1618,7 @@
       "unit": "套",
       "dimensions": "3200×1050×760mm",
       "material": "意大利头层磨砂牛皮 + 鹅绒",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "西湖区",
       "services": [
@@ -1669,7 +1669,7 @@
       "unit": "张",
       "dimensions": "2000×950×750mm",
       "material": "意大利天然米白洞石 · 哑光封孔",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "滨江区",
       "services": [
@@ -1720,7 +1720,7 @@
       "unit": "套",
       "dimensions": "3400×1100×740mm",
       "material": "进口奶杏羊绒布 + 高回弹海绵",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "富阳区",
       "services": [
@@ -1767,7 +1767,7 @@
       "dimensions": "2160×1920×960mm（适配1.8×2.0m）",
       "material": "北美FAS黑胡桃全实木 · 木蜡油",
       "status": "库存",
-      "pricePromise": "出厂价",
+      "pricePromise": "成本价",
       "district": "萧山区",
       "services": [
         "自提",
@@ -1812,7 +1812,7 @@
       "unit": "把",
       "dimensions": "780×820×760mm",
       "material": "黑胡桃热压弯木 + 植鞣马鞍皮",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "滨江区",
       "services": [
@@ -1903,7 +1903,7 @@
       "unit": "张",
       "dimensions": "2000×3000mm（毛高14mm）",
       "material": "100%新西兰原色羊毛 + 纯棉底背",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "西湖区",
       "services": [
@@ -1949,7 +1949,7 @@
       "unit": "张",
       "dimensions": "1100×960×720mm",
       "material": "奶油科技绒 + 实木框架",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "西湖区",
       "services": [
@@ -2032,7 +2032,7 @@
       "unit": "张",
       "dimensions": "Ø900×420mm",
       "material": "意大利岩板 + 碳钢烤漆",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "滨江区",
       "services": [
@@ -2074,7 +2074,7 @@
       "unit": "张",
       "dimensions": "1600×750×750mm",
       "material": "北美白橡实木 · 木蜡油",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "萧山区",
       "services": [
@@ -2116,7 +2116,7 @@
       "unit": "张",
       "dimensions": "820×790×740mm",
       "material": "羊羔绒 + 黑胡桃脚",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "上城区",
       "services": [
@@ -2156,7 +2156,7 @@
       "dimensions": "750×1500×9mm",
       "material": "佛山全瓷通体胚 · 15°柔光釉",
       "status": "库存",
-      "pricePromise": "低于出厂价",
+      "pricePromise": "成本价",
       "district": "余杭区",
       "services": [
         "自提",
@@ -2198,7 +2198,7 @@
       "unit": "台",
       "dimensions": "680×410×460mm（305坑距）",
       "material": "高温微晶自洁釉 · 泡沫盾",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "西湖区",
       "services": [
@@ -2241,7 +2241,7 @@
       "unit": "整套",
       "dimensions": "总宽 3600×高 2450×深 600mm",
       "material": "ENF级板材 + 进口肤感PET + 铝框玻璃门",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "西湖区",
       "services": [
@@ -2283,7 +2283,7 @@
       "unit": "整套",
       "dimensions": "总宽 3200×高 2400mm（含1.6m岩板岛台）",
       "material": "进口爱格板 + 哑光烤漆 + 9mm岩板",
-      "status": "展厅样品",
+      "status": "展厅清样",
       "pricePromise": "低于出厂价",
       "district": "滨江区",
       "services": [
@@ -2349,7 +2349,7 @@
           "l1": "沙发",
           "l2": "模块/异形沙发",
           "style": "意式极简",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "富阳区",
           "services": [
@@ -2369,7 +2369,7 @@
           "l1": "沙发",
           "l2": "转角/贵妃位",
           "style": "侘寂奶油",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "富阳区",
           "services": [
@@ -2389,7 +2389,7 @@
           "l1": "沙发",
           "l2": "单人沙发",
           "style": "侘寂奶油",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "富阳区",
           "services": [
@@ -2438,7 +2438,7 @@
           "l1": "床与床垫",
           "l2": "悬浮床",
           "style": "北欧原木",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "萧山区",
           "services": [
@@ -2458,7 +2458,7 @@
           "l1": "书房家具",
           "l2": "实木书桌",
           "style": "北欧原木",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "萧山区",
           "services": [
@@ -2478,7 +2478,7 @@
           "l1": "柜类收纳",
           "l2": "餐边柜",
           "style": "中古风",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "萧山区",
           "services": [
@@ -2527,8 +2527,8 @@
           "l1": "柜类收纳",
           "l2": "书柜/展示柜",
           "style": "意式极简",
-          "status": "新货",
-          "pricePromise": "出厂价+服务费",
+          "status": "工厂新货",
+          "pricePromise": "出厂价+运费",
           "district": "余杭区",
           "services": [
             "支持配送"
@@ -2546,8 +2546,8 @@
           "l1": "柜类收纳",
           "l2": "书柜/展示柜",
           "style": "北欧原木",
-          "status": "新货",
-          "pricePromise": "出厂价+服务费",
+          "status": "工厂新货",
+          "pricePromise": "出厂价+运费",
           "district": "余杭区",
           "services": [
             "支持配送"
@@ -2565,8 +2565,8 @@
           "l1": "柜类收纳",
           "l2": "餐边柜",
           "style": "现代轻奢",
-          "status": "新货",
-          "pricePromise": "出厂价+服务费",
+          "status": "工厂新货",
+          "pricePromise": "出厂价+运费",
           "district": "余杭区",
           "services": [
             "支持配送"
@@ -2613,7 +2613,7 @@
           "l1": "餐桌餐椅",
           "l2": "岩板/奢石餐桌",
           "style": "意式极简",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "临平区",
           "services": [
@@ -2653,7 +2653,7 @@
           "l1": "茶几电视柜",
           "l2": "悬浮电视柜",
           "style": "侘寂奶油",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "临平区",
           "services": [
@@ -2701,7 +2701,7 @@
           "l1": "软装摆件",
           "l2": "手工地毯",
           "style": "侘寂奶油",
-          "status": "新货",
+          "status": "工厂新货",
           "pricePromise": "出厂价",
           "district": "余杭区",
           "services": [
@@ -2777,7 +2777,7 @@
       "l1": "沙发",
       "l2": "模块/异形沙发",
       "style": "意式极简",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "富阳区",
       "services": [
@@ -2826,7 +2826,7 @@
       "l1": "沙发",
       "l2": "转角/贵妃位",
       "style": "侘寂奶油",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "富阳区",
       "services": [
@@ -2875,7 +2875,7 @@
       "l1": "沙发",
       "l2": "单人沙发",
       "style": "侘寂奶油",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "富阳区",
       "services": [
@@ -2924,7 +2924,7 @@
       "l1": "床与床垫",
       "l2": "悬浮床",
       "style": "北欧原木",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "萧山区",
       "services": [
@@ -2973,7 +2973,7 @@
       "l1": "书房家具",
       "l2": "实木书桌",
       "style": "北欧原木",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "萧山区",
       "services": [
@@ -3022,7 +3022,7 @@
       "l1": "柜类收纳",
       "l2": "餐边柜",
       "style": "中古风",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "萧山区",
       "services": [
@@ -3071,8 +3071,8 @@
       "l1": "柜类收纳",
       "l2": "书柜/展示柜",
       "style": "意式极简",
-      "status": "新货",
-      "pricePromise": "出厂价+服务费",
+      "status": "工厂新货",
+      "pricePromise": "出厂价+运费",
       "district": "余杭区",
       "services": [
         "支持配送"
@@ -3119,8 +3119,8 @@
       "l1": "柜类收纳",
       "l2": "书柜/展示柜",
       "style": "北欧原木",
-      "status": "新货",
-      "pricePromise": "出厂价+服务费",
+      "status": "工厂新货",
+      "pricePromise": "出厂价+运费",
       "district": "余杭区",
       "services": [
         "支持配送"
@@ -3167,8 +3167,8 @@
       "l1": "柜类收纳",
       "l2": "餐边柜",
       "style": "现代轻奢",
-      "status": "新货",
-      "pricePromise": "出厂价+服务费",
+      "status": "工厂新货",
+      "pricePromise": "出厂价+运费",
       "district": "余杭区",
       "services": [
         "支持配送"
@@ -3215,7 +3215,7 @@
       "l1": "餐桌餐椅",
       "l2": "岩板/奢石餐桌",
       "style": "意式极简",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "临平区",
       "services": [
@@ -3313,7 +3313,7 @@
       "l1": "茶几电视柜",
       "l2": "悬浮电视柜",
       "style": "侘寂奶油",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "临平区",
       "services": [
@@ -3361,7 +3361,7 @@
       "l1": "软装摆件",
       "l2": "手工地毯",
       "style": "侘寂奶油",
-      "status": "新货",
+      "status": "工厂新货",
       "pricePromise": "出厂价",
       "district": "余杭区",
       "services": [

@@ -47,14 +47,14 @@ export function Sidebar({ activePage, onNavigate }) {
       {/* 品牌标识 */}
       <div className="flex items-center gap-3 border-b border-line px-5 py-5">
         <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-coral text-sm font-bold text-white shadow-sm">
-          宅
+          名
         </div>
         <div className="min-w-0">
           <div className="truncate text-[15px] font-semibold tracking-tight text-ink">
-            宅选优品
+            名浙荟
           </div>
           <div className="text-[11px] text-ink-secondary">
-            杭州选材商城 · Web 后台
+            杭州选材直供仓 · 后台
           </div>
         </div>
       </div>

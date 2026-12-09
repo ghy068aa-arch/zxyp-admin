@@ -2,7 +2,7 @@ import React, { createContext, useContext, useState, useEffect, useCallback, use
 import { buildInitialAdminState } from '../data/mockAdminSeed';
 import { ADMIN_ROLES } from '../utils/constantsHelper';
 
-const STORAGE_KEY = 'zxyp_admin_state_v1';
+const STORAGE_KEY = 'mzh_admin_state_v2';
 
 const AdminContext = createContext(null);
 
@@ -209,8 +209,9 @@ export function AdminProvider({ children }) {
           targetTitle = merged.title;
           const computedSpecial =
             Boolean(addToHomeSpecial) ||
-            merged.status === '展厅样品' ||
+            merged.status === '展厅清样' ||
             merged.pricePromise === '低于出厂价' ||
+            merged.pricePromise === '成本价' ||
             (merged.origPrice && Number(merged.origPrice) > Number(merged.price));
 
           return {

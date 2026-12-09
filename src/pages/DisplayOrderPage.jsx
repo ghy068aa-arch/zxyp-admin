@@ -129,7 +129,7 @@ export function DisplayOrderPage() {
   const availableSpecialCandidates = useMemo(
     () =>
       approvedProducts.filter(
-        (p) => !p.soldOut && !draftSpecialIds.includes(p.id) && (p.isSpecial || p.pricePromise === '低于出厂价' || p.status === '展厅样品')
+        (p) => !p.soldOut && !draftSpecialIds.includes(p.id) && (p.isSpecial || p.pricePromise === '低于出厂价' || p.pricePromise === '成本价' || p.status === '展厅清样')
       ),
     [approvedProducts, draftSpecialIds]
   );

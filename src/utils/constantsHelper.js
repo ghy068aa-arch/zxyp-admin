@@ -23,9 +23,9 @@ export function checkPricePromiseWarning(product) {
   if (orig > 0 && orig <= price) {
     return '标价大于或等于市场参考价，请核验是否填反';
   }
-  if (product.pricePromise === '低于出厂价') {
-    if (!orig) return '承诺「低于出厂价」但未填写市场参考价，建议补齐参考价供设计师比对';
-    if (price / orig > 0.78) return '承诺「低于出厂价」但当前折扣高于 7.8 折，请核实价格真实性';
+  if (product.pricePromise === '低于出厂价' || product.pricePromise === '成本价') {
+    if (!orig) return `承诺「${product.pricePromise}」但未填写市场参考价，建议补齐参考价供设计师比对`;
+    if (price / orig > 0.78) return `承诺「${product.pricePromise}」但当前折扣高于 7.8 折，请核实价格真实性`;
   }
   return null;
 }
